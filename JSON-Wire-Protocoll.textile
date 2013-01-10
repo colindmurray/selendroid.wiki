@@ -26,9 +26,12 @@ h2. Currently Supported
 | POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* |- |
 
+h3. Currently Supported Locators
 
-
-[1] Find Element(s) only supports a tag name based locator strategy: driver.find_element_by_tag_name("Button") with an option Text value that is the text displayed on the page, like this: driver.find_element_by_tag_name("Button/ENTER")
+|_. *Name* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
+| Id | Find the element by Id. | *DONE* | *DONE* | 
+| xpath | Find the element by Id. | - | *DONE* | 
+| name | Find the element by Id. | - | *DONE* | 
 
 
 h2. Not Yet Implemented
