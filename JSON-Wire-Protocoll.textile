@@ -20,6 +20,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* |- |
 | GET | /sessions | Returns a list of the currently active sessions. | *DONE* |- |
 | POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
+| POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | - | *DONE* |
 
 h3. Currently Supported Locators
@@ -30,8 +31,6 @@ h3. Currently Supported Locators
 |name | Find the element by name. | - | *DONE* |
 |text | Find the element by text. | *DONE* | - |
 |tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | *DONE* | - |
-| POST | /session/:sessionId/window | Change focus to another window. |
-
 
 h2. Not Yet Implemented
 
