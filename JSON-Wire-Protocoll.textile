@@ -4,24 +4,24 @@ This is the initial subset of the "Selenium WebDriver wire protocol":http://code
 h2. Currently Supported
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
-| POST | /session | Create a new session. | *DONE* |- |
-| GET | /session/:sessionId | Retrieve the capabilities of the specified session. | *DONE* |- |
-| DELETE | /session/:sessionId | Delete the session. | *DONE* |- |
-| GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | *DONE* |- |
-| GET | /status | Query the server's current status. | *DONE* | - |
-| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* |- |
+| POST | /session | Create a new session. | *DONE* | *DONE* |
+| GET | /session/:sessionId | Retrieve the capabilities of the specified session. | *DONE* |*DONE* |
+| DELETE | /session/:sessionId | Delete the session. | *DONE* | *DONE* |
+| GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | *DONE* | *DONE* |
+| GET | /status | Query the server's current status. | *DONE* | *DONE* |
+| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
 | POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* |- |
-| POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* |- |
-| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* |- |
+| POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* | *DONE* |
+| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* | *DONE* |
 | GET | /session/:sessionId/url | Retrieve the URL of the current page. | *DONE* | - |
-| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | *DONE* |- |
+| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | *DONE* | *DONE* |
 | GET | /session/:sessionId/element/:id/source | Get the current element source. | *DONE* |- |
-| GET | /session/:sessionId/source | Get the current page source. | *DONE* |- |
-| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* |- |
-| GET | /sessions | Returns a list of the currently active sessions. | *DONE* |- |
+| GET | /session/:sessionId/source | Get the current page source. | *DONE* | *DONE |
+| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* | *DONE* |
+| GET | /sessions | Returns a list of the currently active sessions. | *DONE* | *DONE* |
 | POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
 | POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | - | *DONE* |
+| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
 
 h3. Currently Supported Locators
 
