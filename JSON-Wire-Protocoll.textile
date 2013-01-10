@@ -3,7 +3,7 @@ This is the initial subset of the "Selenium WebDriver wire protocol":http://code
 
 h2. Currently Supported
 
-|_. *HTTP Method* |_. *Path* |_. *Summary* |_. native status |_. webview status |
+|_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
 | GET | /status | Query the server's current status. | *DONE* | - |
 | POST | /session | Create a new session. | *DONE* |- |
 | GET | /session/:sessionId | Retrieve the capabilities of the specified session. | *DONE* |- |
