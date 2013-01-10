@@ -30,8 +30,11 @@ h3. Currently Supported Locators
 
 |_. *Name* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
 | Id | Find the element by Id. | *DONE* | *DONE* | 
-| xpath | Find the element by Id. | - | *DONE* | 
-| name | Find the element by Id. | - | *DONE* | 
+| xpath | Find the element by xpath. | - | *DONE* | 
+| name | Find the element by name. | - | *DONE* | 
+| text | Find the element by text. | *DONE* | - | 
+| tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | *DONE* | - | 
+
 
 
 h2. Not Yet Implemented
