@@ -23,7 +23,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
 
-h3. Currently Supported Locators
+[1] Find Element(s) only supports the following locator strategies:
 
 |_. *Name* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
 |Id | Find the element by Id. | *DONE* | *DONE* |
