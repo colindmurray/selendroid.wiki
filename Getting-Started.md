@@ -5,7 +5,7 @@ For using Selendroid you have to follow the following steps.
 ## Building Selendroid
 
         git clone https://github.com/DominikDary/selendroid.git
-        cd selendroid
+        cd selendroid/selendroid-server
         mvn install -Dandroid.renameInstrumentationTargetPackage=org.openqa.selendroid.testapp
 
 **Important**: You must replace *org.openqa.selendroid.testapp* with the default package of your app.
