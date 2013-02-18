@@ -22,6 +22,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
 | POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
+| GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
 
@@ -49,7 +50,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by `/session/:sessionId/execute_async` are permitted to run before they are aborted and a Timeout error is returned to the client. |
 | GET | /session/:sessionId/window_handle | Retrieve the current window handle. |
 | GET | /session/:sessionId/window_handles | Retrieve the list of all window handles available to the session. |
-
 | POST | /session/:sessionId/url | Navigate to a new URL. |
 | POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. |
 | POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. |
@@ -71,7 +71,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/cookie | Set a cookie. |
 | DELETE | /session/:sessionId/cookie | Delete all cookies visible to the current page. |
 | DELETE | /session/:sessionId/cookie/:name | Delete the cookie with the given name. |
-| GET | /session/:sessionId/title | Get the current page title. |
 | GET | /session/:sessionId/element/:id | Describe the identified element. |
 | POST | /session/:sessionId/element/active | Get the element on the page that currently has focus. |
 | GET | /session/:sessionId/element/:id/name | Query for an element's tag name. |
