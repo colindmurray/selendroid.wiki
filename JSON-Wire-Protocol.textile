@@ -36,12 +36,12 @@ h2. Currently Supported
 
 h2. Not Yet Implemented
 
-|_. *HTTP Method* |_. *Path* |_. *Summary* |
-| POST | /session/:sessionId/frame | Change focus to another frame on the page. | 
-| GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. |
-| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. |
-| GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. |
-| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. |
+|_. *HTTP Method* |_. *Path* |_. *Summary* | 
+| POST | /session/:sessionId/frame | Change focus to another frame on the page. |  
+| GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. | 
+| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | 
+| GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. | 
+| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. | 
 | POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. |
 | GET | /session/:sessionId/orientation | Get the current browser orientation. |
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
