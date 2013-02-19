@@ -23,6 +23,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
+| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
 
@@ -74,8 +75,6 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/element/:id | Describe the identified element. |
 | POST | /session/:sessionId/element/active | Get the element on the page that currently has focus. |
 | GET | /session/:sessionId/element/:id/name | Query for an element's tag name. |
-
-| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. |
 | GET | /session/:sessionId/element/:id/enabled | Determine if an element is currently enabled. |
 | GET | /session/:sessionId/element/:id/equals/:other | Test if two element IDs refer to the same DOM element. |
 | GET | /session/:sessionId/element/:id/displayed | Determine if an element is currently displayed. |
