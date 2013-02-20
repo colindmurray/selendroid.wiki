@@ -1,6 +1,13 @@
 ### Use the Selendroid-Server
 
-For using Selendroid you have to follow the following steps.
+## Build a selendroid server for your app
+
+The recommended way of building a selendroid-server for your app is to use the ruby gem:
+
+		sudo gem install selendroid
+		selendroid build pathToYour.apk
+
+For building Selendroid you have to follow the following steps.
 
 ## Building Selendroid
 
