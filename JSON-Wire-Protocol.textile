@@ -38,7 +38,7 @@ h2. Currently Supported
 h2. Not Yet Implemented
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |
-| POST | /session/:sessionId/frame | Change focus to another frame on the page. |  
+| POST | /session/:sessionId/frame | Change focus to another frame on the page. | 
 | GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. | 
 | GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | 
 | GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. | 
