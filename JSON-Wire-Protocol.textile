@@ -10,7 +10,7 @@ h2. Currently Supported
 | GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | *DONE* | *DONE* |
 | GET | /status | Query the server's current status. | *DONE* | *DONE* |
 | POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* |- |
+| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
 | POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* | *DONE* |
 | GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* | *DONE* |
 | GET | /session/:sessionId/url | Retrieve the URL of the current page. | *DONE* | *DONE* |
