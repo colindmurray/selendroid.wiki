@@ -1,0 +1,1 @@
+![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroidInspector.png)
