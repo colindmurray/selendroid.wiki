@@ -7,10 +7,10 @@ Selendroid comes with a useful little tool called Selendroid Inspector. It’s a
 Features
 --------
 
-1) View hierarchy
-2) View properties
-3) View Capabilities
-4) UI Snapshot, with view locator
+1. View hierarchy
+2. View properties
+3. View Capabilities
+4. UI Snapshot, with view locator
 
 Where do I get it?
 ------------------------
