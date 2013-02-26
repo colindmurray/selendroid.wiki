@@ -1,3 +1,6 @@
+Selendroid Inspector
+====================
+
 Selendroid comes with a useful little tool called Selendroid Inspector. It’s a little web app which is embedded inside your selendroid test server. Its purpose is to let you inspect the current state of your app’s UI.
 ![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroidInspector.png)
 
