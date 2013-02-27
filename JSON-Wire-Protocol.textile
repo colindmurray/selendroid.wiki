@@ -25,6 +25,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
 | GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
+| POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
 
@@ -47,7 +48,6 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/orientation | Get the current browser orientation. |
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
 | POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. |
-| POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. |
 | POST | /session/:sessionId/timeouts | Configure the amount of time that a particular type of operation can execute for before they are aborted and a Timeout error is returned to the client. |
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by `/session/:sessionId/execute_async` are permitted to run before they are aborted and a Timeout error is returned to the client. |
 | GET | /session/:sessionId/window_handle | Retrieve the current window handle. |
