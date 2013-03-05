@@ -28,7 +28,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* | *DONE* |
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/location | Determine an element's location on the screen once it has been scrolled into view. | *DONE* | *DONE* |
+| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | *DONE* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
 
