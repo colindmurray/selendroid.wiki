@@ -26,6 +26,9 @@ h2. Currently Supported
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
 | GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* | *DONE* |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
+| GET | /session/:sessionId/element/:id/location | Determine an element's location on the screen once it has been scrolled into view. | *DONE* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
 
@@ -77,7 +80,6 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/element/:id/enabled | Determine if an element is currently enabled. |
 | GET | /session/:sessionId/element/:id/equals/:other | Test if two element IDs refer to the same DOM element. |
 | GET | /session/:sessionId/element/:id/displayed | Determine if an element is currently displayed. |
-| GET | /session/:sessionId/element/:id/location_in_view | Determine an element's location on the screen once it has been scrolled into view. |
 | GET | /session/:sessionId/element/:id/css/:propertyName | Query the value of an element's computed CSS property. |
 | GET | /session/:sessionId/alert_text | Gets the text of the currently displayed JavaScript `alert()`, `confirm()`, or `prompt()` dialog. |
 | POST | /session/:sessionId/alert_text | Sends keystrokes to a JavaScript `prompt()` dialog. |
@@ -92,8 +94,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/touch/down | Finger down on the screen. |
 | POST | /session/:sessionId/touch/up | Finger up on the screen. |
 | POST | session/:sessionId/touch/move | Finger move on the screen. |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
 | POST | session/:sessionId/touch/doubleclick | Double tap on the touch screen using finger motion events. |
 | POST | session/:sessionId/touch/longclick | Long press on the touch screen using finger motion events. |
 | POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. |
