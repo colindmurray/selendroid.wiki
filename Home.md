@@ -4,4 +4,4 @@ Track our progress implementing the [JSON Wire Protocol](https://github.com/Domi
 
 1.  [Getting Started](wiki/Getting-Started)
 2.  [Selendroid in Practice](wiki/Selendroid-In-Practice)
-
+3.  [Selendroid's Architecture](wiki/Selendroid-Architecture)
