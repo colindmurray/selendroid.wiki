@@ -11,4 +11,3 @@ Selendroid-server is implemented as an Android test project. The provided [ruby 
          selendroid build yourApp.apk
 
 a customized selendroid-server.apk will be build that has the target package of the specified app (yourApp.apk).
-
