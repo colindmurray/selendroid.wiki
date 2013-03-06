@@ -24,7 +24,7 @@ After you have installed your app as well on the device the selendroid-server ca
 
 ## Building Selendroid from scratch
 
-For building Selendroid from scratch (mot needed for selendroid users) you have to follow the following steps:
+For building Selendroid from scratch (not needed for selendroid users) you have to follow the following steps:
 
         git clone https://github.com/DominikDary/selendroid.git
         cd selendroid/selendroid-server
