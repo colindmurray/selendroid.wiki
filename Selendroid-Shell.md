@@ -12,6 +12,14 @@ If you would like to start you custom activity:
 Using the shell
 ---------------
 
+By default the selndroid server and webdriver client are started automatically. If you would like to do it manually, just type
+
+         start_selendroid_server
+
+or
+
+          start_selendroid_client
+
 If you are in the shell and would like to get help, just type
 
           helpme
