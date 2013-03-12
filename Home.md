@@ -7,4 +7,4 @@ Track our progress implementing the [JSON Wire Protocol](https://github.com/Domi
 3.  [Selendroid Inspector](wiki/Selendroid-Inspector)
 4.  [Selendroid Shell](wiki/Selendroid-Shell)
 5.  [Selendroid's Architecture](wiki/Selendroid-Architecture)
-6.  [selendroid-gem](rubygems.org/gems/selendroid)
+6.  [selendroid-gem](http://rubygems.org/gems/selendroid)
