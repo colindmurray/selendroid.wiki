@@ -43,6 +43,6 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |Id | Find the element by Id. | *DONE* | *DONE* |
 |xpath | Find the element by xpath. | - | *DONE* |
 |name | Find the element by name. | *DONE* | *DONE* |
-|text | Find the element by text. | *DONE* | - |
+|text | Find the element by text. | *DONE* | *DONE* |
 |class | Find the element by class. | *DONE* | *DONE* |
 |tag name | Find the element by tag name. | *DONE* | *DONE* |
