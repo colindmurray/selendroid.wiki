@@ -23,6 +23,6 @@ Overview about available keys (original in interface: SelendroidKeys)
 | ANDROID_HOME | \uE101 |
 | MENU |  \uE102 |
 | SEARCH |  \uE103 |
-| SYM | | \uE104 |
+| SYM | \uE104 |
 | ALT_RIGHT | \uE105 |
 | SHIFT_RIGHT | \uE106 |
