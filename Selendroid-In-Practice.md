@@ -5,7 +5,7 @@ Selendroid is offering different ways about how elements can be located. There i
 
 By default selendroid is started in the native mode.
 
-To switch to the web view mode:
+# To switch to the **web view** mode:
 
 Ruby:
 
@@ -19,4 +19,16 @@ Java:
 driver.switchTo().window('WEBVIEW');
 ```
 
-t.b.d.
+# To switch to the **native** mode:
+
+Ruby:
+
+```ruby
+driver.switchToWindow("NATIVE_APP")
+```
+
+Java:
+
+```java
+driver.switchTo().window('NATIVE_APP');
+```
