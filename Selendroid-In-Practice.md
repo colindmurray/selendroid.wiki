@@ -39,10 +39,10 @@ Locating Elements
 Selendroid is offering different ways about how elements can be located. Here you find an overview about he implemented locators:
 
 | Name | Summary | Native Mode | Web View Mode |
-| ---- |:-------:|:-----------:|:-------------:|
+| ---- | ------- |:-----------:|:-------------:|
 |Id | Find the element by Id. | *DONE* | *DONE* |
 |xpath | Find the element by xpath. | - | *DONE* |
 |name | Find the element by name. | *DONE* | *DONE* |
 |text | Find the element by text. | *DONE* | - |
 |class | Find the element by class. | *DONE* | *DONE* |
-|tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | *DONE* | - |
+|tag name | Find the element by tag name. | *DONE* | *DONE* |
