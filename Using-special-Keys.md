@@ -22,6 +22,14 @@ Overview about available keys
 
 | Key        | Unicode Character |
 | ---------- |:-----------------:|
+| ALT_LEFT | \uE00A |
+| DEL | \uE017 |
+| DPAD_DOWN | \uE017 |
+| DPAD_LEFT | \uE012 |
+| DPAD_RIGHT | \uE014 |
+| DPAD_UP | \uE013 |
+| ENTER | \uE013 |
+| SHIFT_LEFT | \uE008 |
 | BACK | \uE100 |
 | ANDROID_HOME | \uE101 |
 | MENU |  \uE102 |
