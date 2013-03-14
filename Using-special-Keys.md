@@ -18,7 +18,7 @@ Java:
 Overview about available keys
 -----------------------------
 
-(The original list is documented in the interface: SelendroidKeys)
+(The original list is documented in the interface: [SelendroidKeys](https://github.com/DominikDary/selendroid/blob/master/selendroid-client/src/main/java/org/openqa/selendroid/SelendroidKeys.java))
 
 | Key        | Unicode Character |
 | ---------- |:-----------------:|
