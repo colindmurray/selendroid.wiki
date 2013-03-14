@@ -1,7 +1,7 @@
 Using special Keys
 ==================
 
-Selendroid offers you to interact with the app using some special keys e.g. like the menu button.
+Selendroid offers you to interact with the app using some special keys e.g. like the Android menu button.
 
 Ruby:
 
