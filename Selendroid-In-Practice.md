@@ -46,3 +46,19 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |text | Find the element by text. | *DONE* | *DONE* |
 |class | Find the element by class. | *DONE* | *DONE* |
 |tag name | Find the element by tag name. | *DONE* | *DONE* |
+
+## Details about the different locator strategies
+
+### Id
+t.b.d.
+### xpath
+t.b.d.
+### name
+t.b.d.
+### text
+t.b.d.
+### class
+t.b.d.
+### tag name 
+t.b.d.
+
