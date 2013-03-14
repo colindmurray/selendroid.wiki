@@ -9,14 +9,14 @@ To switch to the web view mode:
 
 Ruby:
 
-'''ruby
-driver.switchToWindow('WEBVIEW')
-'''
+```ruby
+driver.switchToWindow("WEBVIEW")
+```
 
 Java:
 
-'''java
+```java
 driver.switchTo().window('WEBVIEW');
-'''
+```
 
 t.b.d.
