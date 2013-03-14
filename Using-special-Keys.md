@@ -15,7 +15,10 @@ Java:
 ((HasInputDevices) driver).getKeyboard().sendKeys(SelendroidKeys.MENU);
 ```
 
-Overview about available keys (original in interface: SelendroidKeys)
+Overview about available keys
+-----------------------------
+
+(The original list is documented in the interface: SelendroidKeys)
 
 | Key        | Unicode Character |
 | ---------- |:-----------------:|
