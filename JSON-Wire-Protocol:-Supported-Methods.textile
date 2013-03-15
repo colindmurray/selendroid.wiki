@@ -4,28 +4,30 @@ This is the initial subset of the "Selenium WebDriver wire protocol":http://code
 h2. Currently Supported
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
+| GET | /status | Query the server's current status. | *DONE* | *DONE* |
 | POST | /session | Create a new session. | *DONE* | *DONE* |
 | GET | /session/:sessionId | Retrieve the capabilities of the specified session. | *DONE* |*DONE* |
 | DELETE | /session/:sessionId | Delete the session. | *DONE* | *DONE* |
+| GET | /sessions | Returns a list of the currently active sessions. | *DONE* | *DONE* |
 | GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | *DONE* | *DONE* |
-| GET | /status | Query the server's current status. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* | *DONE* |
 | GET | /session/:sessionId/url | Retrieve the URL of the current page. | *DONE* | *DONE* |
 | POST | /session/:sessionId/url | Navigate to a new URL. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/source | Get the current element source. | *DONE* |- |
 | GET | /session/:sessionId/source | Get the current page source. | *DONE* | *DONE |
-| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* | *DONE* |
-| GET | /sessions | Returns a list of the currently active sessions. | *DONE* | *DONE* |
 | POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
 | POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
-| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* | *DONE* |
+| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
+| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
+| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
+| POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
+| POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* | *DONE* |
+| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* | *DONE* |
+| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | *DONE* | *DONE* |
+| GET | /session/:sessionId/element/:id/source | Get the current element source. | *DONE* |- |
+| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* | *DONE* |
+| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
+| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
 | GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | *DONE* | *DONE* |
 
 [1] Find Element(s) only supports the following locator strategies:
@@ -41,8 +43,8 @@ h2. Currently Supported
 h2. Not Yet Implemented
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | *DONE* | *DONE* |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
 | POST | /session/:sessionId/frame | Change focus to another frame on the page. |
 | GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. |
 | GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. |
@@ -55,7 +57,7 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/timeouts | Configure the amount of time that a particular type of operation can execute for before they are aborted and a Timeout error is returned to the client. |
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by `/session/:sessionId/execute_async` are permitted to run before they are aborted and a Timeout error is returned to the client. |
 | GET | /session/:sessionId/window_handle | Retrieve the current window handle. |
-| GET | /session/:sessionId/window_handles | Retrieve the list of all window handles available to the session. | 
+| GET | /session/:sessionId/window_handles | Retrieve the list of all window handles available to the session. |
 | POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. |
 | POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. |
 | POST | /session/:sessionId/refresh | Refresh the current page. |
