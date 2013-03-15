@@ -78,22 +78,22 @@ If you have a sample web page with the html source code like this, the locators 
                 <div class="topsearch">
                         <ul class="nav logged_out">
                             <li class="pricing">
-<a href="https://github.com/plans">Signup and Pricing</a>
-</li>
+                               <a href="https://github.com/plans">Signup and Pricing</a>
+                          </li>
                             <li class="explore">
-<a href="https://github.com/explore">Explore GitHub</a>
-</li>
+                               <a href="https://github.com/explore">Explore GitHub</a>
+                          </li>
                           <li class="features">
-<a href="https://github.com/features">Features</a>
-</li>
+                               <a href="https://github.com/features">Features</a>
+                          </li>
                             <li class="blog">
-<a href="https://github.com/blog">Blog</a>
-</li>
+                               <a href="https://github.com/blog">Blog</a>
+                          </li>
                           <li class="login">
-<a href="https://github.com/login">Login</a>
-</li>
+                               <a href="https://github.com/login">Login</a>
+                          </li>
                         </ul>
-</div>
+                </div>
 ...
             </div>
             ...
