@@ -47,7 +47,7 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |class | Find the element by class. | ✔ | ✔ |
 |tag name | Find the element by tag name. | ✔ | ✔ |
 
-## Details about the native locator strategies
+## Native locator examples
 
 Sample app view hierarchy in the inspector:
 
@@ -145,7 +145,7 @@ Java:
 driver.findElement(By.tagName("button"));
 ```
 
-## Details about the web locator strategies
+## Web locator Examples
 
 If you have a sample web page with the html source code like this, the locators can be used in the following way:
 
