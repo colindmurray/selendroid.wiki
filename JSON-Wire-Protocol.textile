@@ -17,10 +17,10 @@ h2. Currently Supported
 | POST | /session/:sessionId/window | Change focus to another window. | ✔ | ✔ |
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | ✔ |
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | ✔ | ✔ |
-| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
+| POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | ✔[1] | ✔[1] |
+| POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | ✔[1] | ✔[1] |
+| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. | ✔[1] | ✔[1] |
+| POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. | ✔[1] | ✔[1] |
 | POST | /session/:sessionId/element/:id/click | Click on an element. | ✔ | ✔ |
 | GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | ✔ | ✔ |
 | POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | ✔ | ✔ |
