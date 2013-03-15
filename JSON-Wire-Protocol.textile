@@ -4,41 +4,41 @@ This is the initial subset of the "Selenium WebDriver wire protocol":http://code
 h2. Currently Supported
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
-| GET | /status | Query the server's current status. | *DONE* | *DONE* |
-| POST | /session | Create a new session. | *DONE* | *DONE* |
-| GET | /session/:sessionId | Retrieve the capabilities of the specified session. | *DONE* |*DONE* |
-| DELETE | /session/:sessionId | Delete the session. | *DONE* | *DONE* |
-| GET | /sessions | Returns a list of the currently active sessions. | *DONE* | *DONE* |
-| GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | *DONE* | *DONE* |
-| GET | /session/:sessionId/url | Retrieve the URL of the current page. | *DONE* | *DONE* |
-| POST | /session/:sessionId/url | Navigate to a new URL. | *DONE* | *DONE* |
-| GET | /session/:sessionId/source | Get the current page source. | *DONE* | *DONE |
-| POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | *DONE* |- |
-| POST | /session/:sessionId/window | Change focus to another window. | *DONE* | *DONE* |
-| GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | *DONE* |
-| POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | *DONE* | *DONE* |
+| GET | /status | Query the server's current status. | ✔ | ✔ |
+| POST | /session | Create a new session. | ✔ | ✔ |
+| GET | /session/:sessionId | Retrieve the capabilities of the specified session. | ✔ |✔ |
+| DELETE | /session/:sessionId | Delete the session. | ✔ | ✔ |
+| GET | /sessions | Returns a list of the currently active sessions. | ✔ | ✔ |
+| GET | /session/:sessionId/screenshot | Take a screenshot of the current page. | ✔ | ✔ |
+| GET | /session/:sessionId/url | Retrieve the URL of the current page. | ✔ | ✔ |
+| POST | /session/:sessionId/url | Navigate to a new URL. | ✔ | ✔ |
+| GET | /session/:sessionId/source | Get the current page source. | ✔ | ✔ |
+| POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | ✔ |- |
+| POST | /session/:sessionId/window | Change focus to another window. | ✔ | ✔ |
+| GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | ✔ |
+| POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | ✔ | ✔ |
 | POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
 | POST | /session/:sessionId/elements | Search for multiple elements on the page, starting from the document root. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
 | POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
 | POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. | *PARTIALLY DONE[1]* | *PARTIALLY DONE[1]* |
-| POST | /session/:sessionId/element/:id/click | Click on an element. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/source | Get the current element source. | *DONE* |- |
-| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | *DONE* | *DONE* |
-| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | *DONE* |
-| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | *DONE* | *DONE* |
-| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | *DONE* | *DONE* |
+| POST | /session/:sessionId/element/:id/click | Click on an element. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | ✔ | ✔ |
+| POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/source | Get the current element source. | ✔ |- |
+| POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | ✔ | ✔ |
+| POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | ✔ |
+| GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | ✔ | ✔ |
 
 [1] Find Element(s) only supports the following locator strategies:
 
 |_. *Name* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
-|Id | Find the element by Id. | *DONE* | *DONE* |
-|xpath | Find the element by xpath. | - | *DONE* |
-|name | Find the element by name. | *DONE* | *DONE* |
-|text | Find the element by text. | *DONE* | - |
-|class | Find the element by class. | *DONE* | *DONE* |
-|tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | *DONE* | *DONE* |
+|Id | Find the element by Id. | ✔ | ✔ |
+|xpath | Find the element by xpath. | - | ✔ |
+|name | Find the element by name. | ✔ | ✔ |
+|text | Find the element by text. | ✔ | - |
+|class | Find the element by class. | ✔ | ✔ |
+|tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | ✔ | ✔ |
 
 h2. Not Yet Implemented
 
