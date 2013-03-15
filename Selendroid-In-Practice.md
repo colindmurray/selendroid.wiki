@@ -49,6 +49,14 @@ Selendroid is offering different ways about how elements can be located. Here yo
 
 ## Details about the native locator strategies
 
+Sample app:
+
+| Screenshot of the main activity | View hierarchy |
+| ------------------------------- | -------------- |
+| ![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroid-test-app.png) | ´´´json
+{}
+``` |
+
 ### Id
 t.b.d.
 ### xpath
