@@ -43,7 +43,7 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |Id | Find the element by Id. | ✔ | ✔ |
 |xpath | Find the element by xpath. | ✘  | ✔ |
 |name | Find the element by name. | ✔ | ✔ |
-|text | Find the element by text. | ✔ | ✔ |
+| link text | Find the element by text. | ✔ | ✔ |
 |class | Find the element by class. | ✔ | ✔ |
 |tag name | Find the element by tag name. | ✔ | ✔ |
 
@@ -104,15 +104,88 @@ If you have a sample web page with the html source code like this, the locators 
 ```
 
 **Sample [Source](http://www.ibm.com/developerworks/library/wa-selenium2/index.html)
+
+
 ### Id
-t.b.d.
+
+Ruby:
+
+```ruby
+driver.find_element(:id,'header')
+```
+
+Java:
+
+```java
+driver.findElement(By.id("header"));
+```
+
 ### xpath
-t.b.d.
+
+Ruby:
+
+```ruby
+driver.find_element(:xpath,'//a[@title='logo']')
+```
+
+Java:
+
+```java
+driver.findElement(By.xpath("//a[@title='logo']")); 
+```
+
 ### name
-t.b.d.
-### text
-t.b.d.
+
+Ruby:
+
+```ruby
+driver.find_element(:name,'name')
+```
+
+Java:
+
+```java
+driver.findElement(By.name("name"));
+```
+
+### link text
+
+Ruby:
+
+```ruby
+driver.find_element(:link_text,'Blog')
+```
+
+Java:
+
+```java
+driver.findElement(By.linkText("Blog"));
+```
+
 ### class
-t.b.d.
+
+Ruby:
+
+```ruby
+driver.find_element(:class_name,'login')
+```
+
+Java:
+
+```java
+driver.findElement(By.className("login"));
+```
+
 ### tag name 
-t.b.d.
+
+Ruby:
+
+```ruby
+driver.find_element(:tag_name,'a')
+```
+
+Java:
+
+```java
+driver.findElement(By.tagName("a"));
+```
