@@ -47,8 +47,63 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |class | Find the element by class. | ✔ | ✔ |
 |tag name | Find the element by tag name. | ✔ | ✔ |
 
-## Details about the different locator strategies
+## Details about the native locator strategies
 
+### Id
+t.b.d.
+### xpath
+t.b.d.
+### name
+t.b.d.
+### text
+t.b.d.
+### class
+t.b.d.
+### tag name 
+t.b.d.
+
+## Details about the web locator strategies
+
+If you have a sample web page with the html source code like this, the locators can be used in the following way:
+
+```java
+<html>
+<head>
+    ...
+    </head>
+    <body class="logged_out env-production">
+        <div id="main">
+            <div id="header" class="true">
+...
+                <div class="topsearch">
+                        <ul class="nav logged_out">
+                            <li class="pricing">
+<a href="https://github.com/plans">Signup and Pricing</a>
+</li>
+                            <li class="explore">
+<a href="https://github.com/explore">Explore GitHub</a>
+</li>
+                          <li class="features">
+<a href="https://github.com/features">Features</a>
+</li>
+                            <li class="blog">
+<a href="https://github.com/blog">Blog</a>
+</li>
+                          <li class="login">
+<a href="https://github.com/login">Login</a>
+</li>
+                        </ul>
+</div>
+...
+            </div>
+            ...
+        </div>
+       ...
+    </body>
+</html>
+´´´
+
+**Sample [Source](http://www.ibm.com/developerworks/library/wa-selenium2/index.html)
 ### Id
 t.b.d.
 ### xpath
