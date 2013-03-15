@@ -47,10 +47,7 @@ h2. Not Yet Implemented
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
 | POST | /session/:sessionId/frame | Change focus to another frame on the page. |
 | GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. |
-| GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. |
 | GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. |
-| POST | /session/:sessionId/element/:id/element | Search for an element on the page, starting from the identified element. |
-| POST | /session/:sessionId/element/:id/elements | Search for multiple elements on the page, starting from the identified element. |
 | GET | /session/:sessionId/orientation | Get the current browser orientation. |
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
 | POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. |
@@ -89,7 +86,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/accept_alert | Accepts the currently displayed alert dialog. |
 | POST | /session/:sessionId/dismiss_alert | Dismisses the currently displayed alert dialog. |
 | POST | /session/:sessionId/moveto | Move the mouse by an offset of the specificed element. |
-| POST | /session/:sessionId/click | Click any mouse button (at the coordinates set by the last moveto command). |
 | POST | /session/:sessionId/buttondown | Click and hold the left mouse button (at the coordinates set by the last moveto command). |
 | POST | /session/:sessionId/buttonup | Releases the mouse button previously held (where the mouse is currently at). |
 | POST | /session/:sessionId/doubleclick | Double-clicks at the current mouse coordinates (set by moveto). |
@@ -109,8 +105,6 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/local_storage/key/:key | Get the storage item for the given key. |
 | DELETE | /session/:sessionId/local_storage/key/:key | Remove the storage item for the given key. |
 | GET | /session/:sessionId/local_storage/size | Get the number of items in the storage. |
-| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. |
-| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. |
 | GET | /session/:sessionId/location | Get the current geo location. |
 | POST | /session/:sessionId/location | Set the current geo location. |
 | GET | /session/:sessionId/local_storage | Get all keys of the storage. |
