@@ -49,24 +49,101 @@ Selendroid is offering different ways about how elements can be located. Here yo
 
 ## Details about the native locator strategies
 
-Sample app:
+Sample app view hierarchy in the inspector:
 
-| Screenshot of the main activity | View hierarchy |
-| ------------------------------- | -------------- |
-| ![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroid-test-app.png) |  |
+![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroidInspector.png)
 
 ### Id
-t.b.d.
+
+Means the id that is described in the layout xml file of the corresponding activity.
+
+Ruby:
+
+```ruby
+driver.find_element(:id,'buttonTest')
+```
+
+Java:
+
+```java
+driver.findElement(By.id("buttonTest"));
+```
+
 ### xpath
-t.b.d.
+
+** Not Supported **
+
 ### name
-t.b.d.
-### text
-t.b.d.
+
+Is mapped to the accessibility label (content description) of the view element.
+ 
+Ruby:
+
+```ruby
+driver.find_element(:name,'buttonTestCD')
+```
+
+Java:
+
+```java
+driver.findElement(By.name("buttonTestCD"));
+```
+
+### link text
+
+Mapped to the displayed text of the element.
+
+Ruby:
+
+```ruby
+driver.find_element(:link_text,'EN Button')
+```
+
+Java:
+
+```java
+driver.findElement(By.linkText("EN Button"));
+```
+
 ### class
-t.b.d.
+
+Mapped to the class of the view.
+
+Ruby:
+
+```ruby
+driver.find_element(:class_name,'android.widget.Button')
+```
+
+Java:
+
+```java
+driver.findElement(By.className("android.widget.Button"));
+```
+
 ### tag name 
-t.b.d.
+
+This strategy is called in the native mode the l10n (localization) locator. The given locator will be interpreted as key of the resource bundle file of the app and the key will be translated at runtime and the resulting text will be taken to find an element based on the displayed text.
+
+The selendroid test app contains for the default locale the following entry:
+
+```xml
+<string name="button">EN Button</string>
+```
+
+When in a test the tag name locator *button* is used, as a result selendroid tries to find an view element with the text *EN Button* if the device locale is *EN*.
+
+Ruby:
+
+```ruby
+driver.find_element(:tag_name,'button')
+```
+
+Java:
+
+```java
+driver.findElement(By.tagName("button"));
+```
 
 ## Details about the web locator strategies
 
