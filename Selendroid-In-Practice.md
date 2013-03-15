@@ -40,7 +40,7 @@ Selendroid is offering different ways about how elements can be located. Here yo
 
 | Name | Summary | Native Mode | Web View Mode |
 | ---- | ------- |:-----------:|:-------------:|
-|Id | Find the element by Id. | *DONE* | *DONE* |
+|Id | Find the element by Id. | ✔ | ✔ |
 |xpath | Find the element by xpath. | - | *DONE* |
 |name | Find the element by name. | *DONE* | *DONE* |
 |text | Find the element by text. | *DONE* | *DONE* |
@@ -61,4 +61,3 @@ t.b.d.
 t.b.d.
 ### tag name 
 t.b.d.
-
