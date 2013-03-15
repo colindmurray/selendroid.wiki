@@ -41,11 +41,11 @@ Selendroid is offering different ways about how elements can be located. Here yo
 | Name | Summary | Native Mode | Web View Mode |
 | ---- | ------- |:-----------:|:-------------:|
 |Id | Find the element by Id. | ✔ | ✔ |
-|xpath | Find the element by xpath. | - | *DONE* |
-|name | Find the element by name. | *DONE* | *DONE* |
-|text | Find the element by text. | *DONE* | *DONE* |
-|class | Find the element by class. | *DONE* | *DONE* |
-|tag name | Find the element by tag name. | *DONE* | *DONE* |
+|xpath | Find the element by xpath. | ✘  | ✔ |
+|name | Find the element by name. | ✔ | ✔ |
+|text | Find the element by text. | ✔ | ✔ |
+|class | Find the element by class. | ✔ | ✔ |
+|tag name | Find the element by tag name. | ✔ | ✔ |
 
 ## Details about the different locator strategies
 
