@@ -53,11 +53,7 @@ Sample app:
 
 | Screenshot of the main activity | View hierarchy |
 | ------------------------------- | -------------- |
-| ![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroid-test-app.png) | `
-{
- element 1
-}
-` |
+| ![Selendroid Inspector](https://raw.github.com/DominikDary/selendroid/gh-pages/selendroid-test-app.png) |  |
 
 ### Id
 t.b.d.
