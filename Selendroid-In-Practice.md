@@ -101,7 +101,7 @@ If you have a sample web page with the html source code like this, the locators 
        ...
     </body>
 </html>
-´´´
+```
 
 **Sample [Source](http://www.ibm.com/developerworks/library/wa-selenium2/index.html)
 ### Id
