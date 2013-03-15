@@ -22,12 +22,3 @@ After you have installed your app as well on the device the selendroid-server ca
 
 **Important**: You must replace *org.openqa.selendroid.testapp.HomeScreenActivity* with the full path to your Android app main activity.
 
-## Building Selendroid from scratch
-
-For building Selendroid from scratch (not needed for selendroid users) you have to follow the following steps:
-
-        git clone https://github.com/DominikDary/selendroid.git
-        cd selendroid/selendroid-server
-        mvn install -Dandroid.renameInstrumentationTargetPackage=org.openqa.selendroid.testapp
-
-**Important**: You must replace *org.openqa.selendroid.testapp* with the default package of your app.
