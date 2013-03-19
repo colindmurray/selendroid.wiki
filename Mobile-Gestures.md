@@ -1,4 +1,6 @@
-Selendroid is implementing since version 0.3 the [Advanced User Interactions API](http://code.google.com/p/selenium/wiki/AdvancedUserInteractions). This is a new, more comprehensive API for describing actions a user can perform on a web page. This includes actions such as drag and drop or clicking multiple elements while holding down the Control key. 
+Selendroid is implementing (since version 0.3) the [Advanced User Interactions API](http://code.google.com/p/selenium/wiki/AdvancedUserInteractions). This is a new, more comprehensive API for describing actions a user can perform on a web page. This includes actions such as drag and drop or clicking multiple elements while holding down the Control key. 
+
+## Examples
 
 ### To swipe from right to left
 
