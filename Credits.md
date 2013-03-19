@@ -4,3 +4,4 @@
 * [NativeDriver Project](http://code.google.com/p/nativedriver/)
 * [Robotium](https://github.com/jayway/robotium)
 * [Re-Sign Tool](https://github.com/troido/resign)
+* [Github's Android App](https://github.com/github/android)
