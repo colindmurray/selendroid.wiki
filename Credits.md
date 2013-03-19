@@ -4,4 +4,3 @@
 * [NativeDriver Project](http://code.google.com/p/nativedriver/)
 * [Robotium](https://github.com/jayway/robotium)
 * [Re-Sign Tool](https://github.com/troido/resign)
-* [iOS-Driver](https://github.com/freynaud/ios-driver)
