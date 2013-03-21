@@ -10,7 +10,7 @@ By default selendroid is started in the native mode.
 Ruby:
 
 ```ruby
-driver.switchToWindow('WEBVIEW')
+driver.switch_to.window('WEBVIEW')
 ```
 
 Java:
