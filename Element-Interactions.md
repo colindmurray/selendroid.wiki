@@ -3,6 +3,7 @@
 Details about finding element you find on this [wiki page](wiki/Finding-Elements).
 
 ### Get Text
+Returns the text of an element. In case of a Html anchor tag this is the text of link.
 
 Ruby:
 
