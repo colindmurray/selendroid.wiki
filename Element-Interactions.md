@@ -2,19 +2,33 @@
 
 Details about finding element you find on this [wiki page](wiki/Finding-Elements).
 
-## Get Text
+### Get Text
 
-## Click
+Ruby:
 
-## Send Keys
+```ruby
+element = driver.find_element(:id, 'your_id')
+element.text
+```
 
-## Get Element Attributes
+Java:
 
-## Clear
+```java
+WebElement element=driver.findElement(By.id("your_id"));
+element.getText();
+```
 
-## Is Selected
+### Click
 
-## Get Size
+### Send Keys
 
-## Get Location
+### Get Element Attributes
+
+### Clear
+
+### Is Selected
+
+### Get Size
+
+### Get Location
 
