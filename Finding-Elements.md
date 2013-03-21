@@ -24,7 +24,7 @@ driver.switchTo().window("WEBVIEW");
 Ruby:
 
 ```ruby
-driver.switchToWindow('NATIVE_APP')
+driver.switch_to.window('NATIVE_APP')
 ```
 
 Java:
