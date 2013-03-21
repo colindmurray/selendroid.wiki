@@ -1,6 +1,6 @@
 # How to interact with found elements
 
-Details about finding element you find on this [wiki page](wiki/Finding-Elements).
+Details about finding element you find on this [wiki page](Finding-Elements).
 
 ### Get Text
 Returns the text of an element. In case of a Html anchor tag this is the text of link.
