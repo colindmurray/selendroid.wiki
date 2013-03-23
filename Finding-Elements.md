@@ -46,6 +46,7 @@ Selendroid is offering different ways about how elements can be located. Here yo
 | link text | Find the element by text. | ✔ | ✔ |
 |class | Find the element by class. | ✔ | ✔ |
 |tag name | Find the element by tag name. | ✔ | ✔ |
+|css selector | Find the element by css selector. | ✘ | ✔ |
 
 ## Native locator examples
 
@@ -70,6 +71,10 @@ driver.findElement(By.id("buttonTest"));
 ```
 
 ### xpath
+
+*Not Supported*
+
+### css
 
 *Not Supported*
 
@@ -272,3 +277,7 @@ Java:
 ```java
 driver.findElement(By.tagName("a"));
 ```
+
+### css selector
+
+t.b.d. 
