@@ -3,7 +3,9 @@ This is the initial subset of the "Selenium WebDriver wire protocol":http://code
 
 h2. Currently Supported
 
-|_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
+
+| *HTTP Method* | *Path* | *Summary* | *Native Element Status*  | *Webview Element Status* |
+|:------------- |:------ |:----------|:------------------------:|:------------------------:|
 | GET | /status | Query the server's current status. | ✔ | ✔ |
 | POST | /session | Create a new session. | ✔ | ✔ |
 | GET | /session/:sessionId | Retrieve the capabilities of the specified session. | ✔ |✔ |
@@ -13,7 +15,7 @@ h2. Currently Supported
 | GET | /session/:sessionId/url | Retrieve the URL of the current page. | ✔ | ✔ |
 | POST | /session/:sessionId/url | Navigate to a new URL. | ✔ | ✔ |
 | GET | /session/:sessionId/source | Get the current page source. | ✔ | ✔ |
-| POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | ✔ |- |
+| POST | /session/:sessionId/timeouts/implicit_wait | Set the amount of time the driver should wait when searching for elements. | ✔ | ✘ |
 | POST | /session/:sessionId/window | Change focus to another window. | ✔ | ✔ |
 | GET | /session/:sessionId/title | Get the current page title. | *NOT SUPPORTED* | ✔ |
 | POST | /session/:sessionId/keys | Send a sequence of key strokes to the active element. | ✔ | ✔ |
@@ -24,33 +26,37 @@ h2. Currently Supported
 | POST | /session/:sessionId/element/:id/click | Click on an element. | ✔ | ✔ |
 | GET | /session/:sessionId/element/:id/text | Returns the visible text for the element. | ✔ | ✔ |
 | POST | /session/:sessionId/element/:id/value | Send a sequence of key strokes to an element. | ✔ | ✔ |
-| GET | /session/:sessionId/element/:id/source | Get the current element source. | ✔ |- |
+| GET | /session/:sessionId/element/:id/source | Get the current element source. | ✔ | ✘ |
 | POST | /session/:sessionId/element/:id/clear | Clear a `TEXTAREA` or `text INPUT` element's value. | ✔ | ✔ |
 | POST | /session/:sessionId/element/:id/submit | Submit a `FORM` element. | *NOT SUPPORTED* | ✔ |
 | GET | /session/:sessionId/element/:id/selected | Determine if an `OPTION` element, or an `INPUT` element of type `checkbox` or `radiobutton` is currently selected. | ✔ | ✔ |
 | GET | /session/:sessionId/element/:id/location | Determine an element's location on the page. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/displayed | Determine if an element is currently displayed. | ✔ | ✔ |
+| GET | /session/:sessionId/element/:id/enabled | Determine if an element is currently enabled. | ✔ | ✔ |
+| POST | /session/:sessionId/touch/click | Single tap on the touch enabled device. | ✔ | ✔ |
+| POST | /session/:sessionId/touch/down | Finger down on the screen. | ✔ | ✔ |
+| POST | /session/:sessionId/touch/up | Finger up on the screen. | ✔ | ✔ |
+| POST | session/:sessionId/touch/move | Finger move on the screen. | ✔ | ✔ |
+| POST | session/:sessionId/touch/doubleclick | Double tap on the touch screen using finger motion events. | ✔ | ✔ |
+| POST | session/:sessionId/touch/longclick | Long press on the touch screen using finger motion events. | ✔ | ✔ |
+| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. | ✔ | ✔ |
+| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. | ✔ | ✔ |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
+| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
+| POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. | *NOT SUPPORTED* | ✔ |
 
-[1] Find Element(s) only supports the following locator strategies:
 
-|_. *Name* |_. *Summary* |_. *Native Element Status* |_. *Webview Element Status* |
-|Id | Find the element by Id. | ✔ | ✔ |
-|xpath | Find the element by xpath. | - | ✔ |
-|name | Find the element by name. | ✔ | ✔ |
-|text | Find the element by text. | ✔ | - |
-|class | Find the element by class. | ✔ | ✔ |
-|tag name | Find the element by tag name.  In case of the native element this represents a l10n locator of the l10n key in the resource bundle of the app. | ✔ | ✔ |
+[1] For more information on finding and interacting with elements, and which locator strategies are supported in Selendroid, visit [Finding](wiki/Finding-Elements) and [interacting with elements](wiki/Element-Interactions).
+
 
 h2. Not Yet Implemented
 
-|_. *HTTP Method* |_. *Path* |_. *Summary* |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
-| POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. |
-| POST | /session/:sessionId/frame | Change focus to another frame on the page. |
-| GET | /session/:sessionId/element/:id/attribute/:name | Get the value of an element's attribute. |
-| GET | /session/:sessionId/element/:id/size | Determine an element's size in pixels. |
+| *HTTP Method* | *Path* | *Summary* |
+|:------------- |:------ |:----------|
 | GET | /session/:sessionId/orientation | Get the current browser orientation. |
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
-| POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. |
 | POST | /session/:sessionId/timeouts | Configure the amount of time that a particular type of operation can execute for before they are aborted and a Timeout error is returned to the client. |
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by `/session/:sessionId/execute_async` are permitted to run before they are aborted and a Timeout error is returned to the client. |
 | GET | /session/:sessionId/window_handle | Retrieve the current window handle. |
@@ -64,6 +70,7 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/ime/activated | Indicates whether IME input is active at the moment (not if it's available. |
 | POST | /session/:sessionId/ime/deactivate | De-activates the currently-active IME engine. |
 | POST | /session/:sessionId/ime/activate | Make an engines that is available (appears on the listreturned by getAvailableEngines) active. |
+| POST | /session/:sessionId/frame | Change focus to another frame on the page. |
 | DELETE | /session/:sessionId/window | Close the current window. |
 | POST | /session/:sessionId/window/:windowHandle/size | Change the size of the specified window. |
 | GET | /session/:sessionId/window/:windowHandle/size | Get the size of the specified window. |
@@ -77,9 +84,7 @@ h2. Not Yet Implemented
 | GET | /session/:sessionId/element/:id | Describe the identified element. |
 | POST | /session/:sessionId/element/active | Get the element on the page that currently has focus. |
 | GET | /session/:sessionId/element/:id/name | Query for an element's tag name. |
-| GET | /session/:sessionId/element/:id/enabled | Determine if an element is currently enabled. |
 | GET | /session/:sessionId/element/:id/equals/:other | Test if two element IDs refer to the same DOM element. |
-| GET | /session/:sessionId/element/:id/displayed | Determine if an element is currently displayed. |
 | GET | /session/:sessionId/element/:id/css/:propertyName | Query the value of an element's computed CSS property. |
 | GET | /session/:sessionId/alert_text | Gets the text of the currently displayed JavaScript `alert()`, `confirm()`, or `prompt()` dialog. |
 | POST | /session/:sessionId/alert_text | Sends keystrokes to a JavaScript `prompt()` dialog. |
@@ -89,14 +94,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/buttondown | Click and hold the left mouse button (at the coordinates set by the last moveto command). |
 | POST | /session/:sessionId/buttonup | Releases the mouse button previously held (where the mouse is currently at). |
 | POST | /session/:sessionId/doubleclick | Double-clicks at the current mouse coordinates (set by moveto). |
-| POST | /session/:sessionId/touch/click | Single tap on the touch enabled device. |
-| POST | /session/:sessionId/touch/down | Finger down on the screen. |
-| POST | /session/:sessionId/touch/up | Finger up on the screen. |
-| POST | session/:sessionId/touch/move | Finger move on the screen. |
-| POST | session/:sessionId/touch/doubleclick | Double tap on the touch screen using finger motion events. |
-| POST | session/:sessionId/touch/longclick | Long press on the touch screen using finger motion events. |
-| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. |
-| POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. |
 | GET | /session/:sessionId/location | Get the current geo location. |
 | POST | /session/:sessionId/location | Set the current geo location. |
 | GET | /session/:sessionId/local_storage | Get all keys of the storage. |
