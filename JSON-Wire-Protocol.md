@@ -1,4 +1,4 @@
-This is the initial subset of the "Selenium WebDriver wire protocol":http://code.google.com/p/selenium/wiki/JsonWireProtocol that is currently supported in Selendroid. This provides the minimal set of navigation and element interactions to perform an automation test. Future versions will support more of the wire protocol.  
+This is the initial subset of the [Selenium WebDriver wire protocol](http://code.google.com/p/selenium/wiki/JsonWireProtocol) that is currently supported in Selendroid. This provides the minimal set of navigation and element interactions to perform an automation test. Future versions will support more of the wire protocol.  
 
 
 h2. Currently Supported
