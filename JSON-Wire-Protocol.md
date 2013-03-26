@@ -1,7 +1,7 @@
 This is the initial subset of the [Selenium WebDriver wire protocol](http://code.google.com/p/selenium/wiki/JsonWireProtocol) that is currently supported in Selendroid. This provides the minimal set of navigation and element interactions to perform an automation test. Future versions will support more of the wire protocol.  
 
 
-h2. Currently Supported
+## Currently Supported
 
 
 | *HTTP Method* | *Path* | *Summary* | *Native Element Status*  | *Webview Element Status* |
@@ -51,7 +51,7 @@ h2. Currently Supported
 [1] For more information on finding and interacting with elements, and which locator strategies are supported in Selendroid, visit [Finding](wiki/Finding-Elements) and [interacting with elements](wiki/Element-Interactions).
 
 
-h2. Not Yet Implemented
+## Not Yet Implemented
 
 | *HTTP Method* | *Path* | *Summary* |
 |:------------- |:------ |:----------|
