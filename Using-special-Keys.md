@@ -28,7 +28,7 @@ Overview about available keys
 | DPAD_LEFT | \uE012 |
 | DPAD_RIGHT | \uE014 |
 | DPAD_UP | \uE013 |
-| ENTER | \uE013 |
+| ENTER | \uE007 |
 | SHIFT_LEFT | \uE008 |
 | BACK | \uE100 |
 | ANDROID_HOME | \uE101 |
