@@ -6,7 +6,7 @@ Selendroid offers you to interact with the app using some special keys e.g. like
 Ruby:
 
 ```ruby
-driver.keyboard.send_keys("r\uE102")
+driver.keyboard.send_keys("\uE102")
 ```
 
 Java: 
