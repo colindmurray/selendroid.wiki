@@ -1,0 +1,1 @@
+**IMPORTANT: A normal selendroid user does not need to follow this steps, the selendroid gem is doing this for you.**
