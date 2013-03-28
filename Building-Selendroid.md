@@ -37,3 +37,7 @@ The main tests for verifying selendroid are:
 * ElementInteractionTests
 
 Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/webviewdrivertests).
+
+# CI Infrastructure
+
+t.b.d.
