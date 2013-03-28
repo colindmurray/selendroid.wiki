@@ -13,7 +13,7 @@ For building Selendroid from scratch (only needed for commiters!) you have to fo
 If you want to run the selendroid server:
 
 		# install the selendroid server: 
-                adb install -r target/selendroid-server-0.3.apk
+		adb install -r target/selendroid-server-0.3.apk
 		# start the selendroid server: 
 		adb shell am instrument -e main_activity 'org.openqa.selendroid.testapp.HomeScreenActivity' org.openqa.selendroid/org.openqa.selendroid.ServerInstrumentation
 		# replace 'org.openqa.selendroid.testapp.HomeScreenActivity' with your app's 'main activity'.
