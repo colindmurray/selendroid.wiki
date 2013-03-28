@@ -1,6 +1,4 @@
-Welcome to the selendroid wiki!
-
-Track our progress implementing the [JSON Wire Protocol](https://github.com/DominikDary/selendroid/wiki/JSON-Wire-Protocol)
+Welcome to the official **selendroid wiki**!
 
 **Seldroid Users:**
 *  [Getting Started](wiki/Getting-Started)
@@ -15,4 +13,5 @@ Track our progress implementing the [JSON Wire Protocol](https://github.com/Domi
 **Seldroid Contributers:**
 *  [Selendroid's Architecture](wiki/Selendroid-Architecture)
 *  [Build Selendroid](wiki/Building-Selendroid)
+*  [Track our progress implementing the JSON Wire Protocol](https://github.com/DominikDary/selendroid/wiki/JSON-Wire-Protocol)
 
