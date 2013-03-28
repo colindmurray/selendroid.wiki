@@ -19,3 +19,9 @@ If you want to run the selendroid server:
 		# replace 'org.openqa.selendroid.testapp.HomeScreenActivity' with your app's 'main activity'.
 		# activate port forwarding.
 		adb forward tcp:8080 tcp:8080
+
+If you see errors like this (while installing or running):
+
+		Failure [INSTALL_PARSE_FAILED_INCONSISTENT_CERTIFICATES]
+
+This means selendroid-server app and the app under tests have been signed with different certificates. Selendroid server is by default signed with the debug certificate of the machine where it was build. For re-signing the app under test you can use the [re-sign tool](http://www.troido.de/re-sign.jar), which is available under the Apachae 2 Licence.
