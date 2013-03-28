@@ -12,6 +12,6 @@ Welcome to the official **selendroid wiki**!
 
 **Seldroid Contributers:**
 *  [Selendroid's Architecture](wiki/Selendroid-Architecture)
-*  [Build Selendroid](wiki/Building-Selendroid)
+*  [Build and Test Selendroid itself](wiki/Building-Selendroid)
 *  [Track our progress implementing the JSON Wire Protocol](https://github.com/DominikDary/selendroid/wiki/JSON-Wire-Protocol)
 
