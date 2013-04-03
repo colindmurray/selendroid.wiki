@@ -38,6 +38,5 @@ The main tests for verifying selendroid are:
 
 Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/webviewdrivertests).
 
-# CI Infrastructure
-
-t.b.d.
+## CI Infrastructure
+As of now we use [Travis-CI](https://travis-ci.org/DominikDary/selendroid) to build and test selendroid. The current configuration is done in the file [.travis.yml](https://github.com/DominikDary/selendroid/blob/master/.travis.yml)
