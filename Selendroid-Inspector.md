@@ -12,6 +12,10 @@ Features
 3. View Capabilities
 4. UI Snapshot, with view locator
 
+**Note**: The inspector currently does not support inspecting web views. For getting the html page source you can type in the selendroid shell:
+
+```ruby driver.page_source ```
+
 Where do I get it?
 ------------------------
 
