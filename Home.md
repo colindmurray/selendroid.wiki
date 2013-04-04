@@ -8,6 +8,7 @@ Welcome to the official **selendroid wiki**!
 *  [Using Mobile Gestures](wiki/Mobile-Gestures)
 *  [Selendroid Inspector: to inspect the UI hierarchy](wiki/Selendroid-Inspector)
 *  [Selendroid Shell](wiki/Selendroid-Shell)
+*  [Run as a regular node in a Selenium Grid](https://github.com/DominikDary/selendroid/blob/master/selendroid-grid-plugin/README.md)
 *  [Inspiring or Contributing Projects](wiki/Credits)
 
 **Seldroid Contributers:**
