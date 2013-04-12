@@ -12,6 +12,9 @@
 ### Extra Features ###
 
  * [[Mobile Gestures]]
- * [Grid Support](https://github.com/DominikDary/selendroid/blob/master/selendroid-grid-plugin/README.md)
+ * [[Grid Support]]
  * [[Selendroid Shell]]
  * [[Selendroid Inspector]]
+
+
+
