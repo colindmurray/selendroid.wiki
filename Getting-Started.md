@@ -21,7 +21,7 @@ Install the apks first:
 After you have installed your app as well on the device the selendroid-server can be started:
 
         # Starting Android instrumentation
-        adb shell am instrument -e main_activity 'org.openqa.selendroid.testapp.HomeScreenActivity' org.openqa.selendroid/org.openqa.selendroid.ServerInstrumentation
+        adb shell am instrument -e main_activity 'org.openqa.selendroid.testapp.HomeScreenActivity' org.openqa.selendroid/.ServerInstrumentation
         # Activating port forwarding to port 8080
         adb forward tcp:8080 tcp:8080
 
