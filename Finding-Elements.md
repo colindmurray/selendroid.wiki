@@ -43,8 +43,8 @@ Selendroid is offering different ways about how elements can be located. Here yo
 |Id | Find the element by Id. | ✔ | ✔ |
 |xpath | Find the element by xpath. | ✘  | ✔ |
 |name | Find the element by name. | ✔ | ✔ |
-| link text | Find the element by text. | ✔ | ✔ |
-| partial link text | Find the element by partial text. | ✔ | ✔ |
+|link text | Find the element by text. | ✔ | ✔ |
+|partial link text | Find the element by partial text. | ✔ | ✔ |
 |class | Find the element by class. | ✔ | ✔ |
 |tag name | Find the element by tag name. | ✔ | ✔ |
 |css selector | Find the element by css selector. | ✘ | ✔ |
@@ -125,6 +125,7 @@ Java:
 
 ```java
 driver.findElement(By.partialLinkText("EN Butto"));
+```
 
 ### class
 
@@ -264,6 +265,20 @@ Java:
 
 ```java
 driver.findElement(By.linkText("Blog"));
+```
+
+### partial link text
+
+Ruby:
+
+```ruby
+driver.find_element(:partial_link_text,'Blo')
+```
+
+Java:
+
+```java
+driver.findElement(By.partialLinkText("Blo"));
 ```
 
 ### class
