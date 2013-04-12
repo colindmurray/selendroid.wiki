@@ -5,13 +5,18 @@
 The recommended way of building a selendroid-server for your app is to use the ruby gem:
 
 		sudo gem install selendroid
-		selendroid build pathToYour.apk
-
-## Installing Selendroid
-
-        adb install target/selendroid-server-0.1.apk
+		selendroid build-and-start pathToYour.apk
 
 ## Running Tests
+
+Now you are able to run the test.
+
+## Manual Installation
+
+Install the apks first:
+
+        adb install -r yourApp.apk
+        adb install -r selendroid-server-X.X.X.apk
 
 After you have installed your app as well on the device the selendroid-server can be started:
 
