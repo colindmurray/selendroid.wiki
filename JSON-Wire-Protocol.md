@@ -45,7 +45,7 @@ This is the initial subset of the [Selenium WebDriver wire protocol](http://code
 | POST | session/:sessionId/touch/flick | Flick on the touch screen using finger motion events. | ✔ | ✔ |
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
-| POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. | *NOT SUPPORTED* | ✔ |
+| POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. | *Partially SUPPORTED* | ✔ |
 
 
 [1] For more information on finding and interacting with elements, and which locator strategies are supported in Selendroid, visit [Finding](wiki/Finding-Elements) and [interacting with elements](wiki/Element-Interactions).
