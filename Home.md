@@ -4,6 +4,7 @@ Welcome to the official **selendroid wiki**!
 *  [Getting Started](wiki/Getting-Started)
 *  [About how you can find UI elements](wiki/Finding-Elements)
 *  [About how how to interact with elements](wiki/Element-Interactions)
+*  [FAQ](wiki/Frequently-Asked-Questions)
 *  [Using special keys like the menu key](wiki/Using-Special-Keys)
 *  [Using Mobile Gestures](wiki/Mobile-Gestures)
 *  [Selendroid Inspector: to inspect the UI hierarchy](wiki/Selendroid-Inspector)
