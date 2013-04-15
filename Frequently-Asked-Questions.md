@@ -1,4 +1,4 @@
-FAQ
+## FAQ
 
 * [Does selendroid require to modify your app?](#q-does-selendroid-require-to-modify-your-app)
 * [Can only the app itself be automated?](#q-can-only-the-app-itself-be-automated)
