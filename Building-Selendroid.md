@@ -38,6 +38,17 @@ The main tests for verifying selendroid are:
 
 Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/webviewdrivertests).
 
+Testing selendroid requires following steps:
+
+* clone the project
+* build it via `mvn clean install`
+* install the server via `adb install -r selendroid-server/target/selendroid-server-0.3.apk`
+* install the server via `adb install -r selendroid-test-app/target/selendroid-test-app-0.3.apk`
+* `./selendroid-server/start-server.sh`
+* `cd selendroid-large-tests`
+* `mvn clean install -DskipTests=false`
+* drink a coffee and wait for the test results ;-)
+
 ## CI Infrastructure
 As of now we use [Travis-CI](https://travis-ci.org/DominikDary/selendroid) to build and test selendroid. The current configuration is done in the file [.travis.yml](https://github.com/DominikDary/selendroid/blob/master/.travis.yml)
 
