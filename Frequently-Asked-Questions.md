@@ -4,7 +4,7 @@
 * [Can only the app itself be automated?](#q-can-only-the-app-itself-be-automated)
 * [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
-* [How do you test that actually selendroid works fine?]()
+* [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
 
 ### Q: Does selendroid require to modify your app?
 
