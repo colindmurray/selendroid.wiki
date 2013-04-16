@@ -30,7 +30,7 @@ This means selendroid-server app and the app under tests have been signed with d
 
 To test selendroid there is a [special app](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app) that we use to verify that everything is working as expected. The end-to-end tests for this application are called large tests are are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests).
 
-The main tests for verifying selendroid are:
+### The main tests for verifying selendroid are:
 
 * ElementFindingTest
 * ChildElementFindingTest
@@ -38,7 +38,7 @@ The main tests for verifying selendroid are:
 
 Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/webviewdrivertests).
 
-Testing selendroid requires following steps:
+### Testing selendroid requires following steps:
 
 * clone the project
 * build it via `mvn clean install`
