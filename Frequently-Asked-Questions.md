@@ -4,6 +4,7 @@
 * [Can only the app itself be automated?](#q-can-only-the-app-itself-be-automated)
 * [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
+* [How do you test that actually selendroid works fine?]()
 
 ### Q: Does selendroid require to modify your app?
 
@@ -20,3 +21,7 @@ A: Yes, selendroid can automate native and hybrid apps.
 ### Q: Does selendroid creates and starts automatically emulators for you?
 
 A: No, selendroid is not starting or creating emulators.
+
+### Q: How do you test that actually selendroid works fine?
+
+A: We are maintaining a special test app with a bunch of automated tests. Those tests are executed before we release and also everytime a commit is done. We use as a continuous integration server [Travis-ci](http://www.travis-ci.org).
