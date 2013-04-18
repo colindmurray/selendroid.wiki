@@ -161,7 +161,7 @@ driver.findElement(By.tagName("Button"));
 ### IMPORTANT NOTE: Finding Elements by l10n Key
 Find By L10n was till version 0.3 mapped to find by tag name and since version 0.4-snapshot it is available as a script.
 
-Useage: 
+Usage (e.g. Java): 
 
 ```java
 ((JavascriptExecutor) driver).executeScript("getL10nKeyTranslation", "l10nKey");
