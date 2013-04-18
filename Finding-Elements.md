@@ -158,18 +158,15 @@ Java:
 driver.findElement(By.tagName("Button"));
 ```
 
-**NOTE**
-Find By L10n is in version 0.3 mapped to find by tag name and in snapshot version currently missing:
-This strategy is called in the native mode the l10n (localization) locator. The given locator will be interpreted as key of the resource bundle file of the app and the key will be translated at runtime and the resulting text will be taken to find an element based on the displayed text.
+### IMPORTANT NOTE: Finding Elements by l10n Key
+Find By L10n was until version 0.3 mapped to find by tag name and since version 0.4-snapshot it is available as script.
 
-The selendroid test app contains for the default locale the following entry:
+Useage: 
 
-```xml
-<string name="button">EN Button</string>
+```java
+((JavascriptExecutor) driver).executeScript("getL10nKeyTranslation", "l10nKey");
 ```
-
-When in a test the tag name locator *button* is used, as a result selendroid tries to find an view element with the text *EN Button* if the device locale is *EN*.
-
+The parameter will be interpreted (in this sample 'l10nKey') as key of the resource bundle file of the app and the key will be translated at runtime and translated text will be returned.
 
 ## Web locator Examples
 
