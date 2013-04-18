@@ -144,7 +144,22 @@ driver.findElement(By.className("android.widget.Button"));
 ```
 
 ### tag name 
+Mapped to find element by class.
 
+Ruby:
+
+```ruby
+driver.find_element(:tag_name,'Button')
+```
+
+Java:
+
+```java
+driver.findElement(By.tagName("Button"));
+```
+
+**NOTE**
+Find By L10n is in version 0.3 mapped to find by tag name and in snapshot version currently missing:
 This strategy is called in the native mode the l10n (localization) locator. The given locator will be interpreted as key of the resource bundle file of the app and the key will be translated at runtime and the resulting text will be taken to find an element based on the displayed text.
 
 The selendroid test app contains for the default locale the following entry:
@@ -155,17 +170,6 @@ The selendroid test app contains for the default locale the following entry:
 
 When in a test the tag name locator *button* is used, as a result selendroid tries to find an view element with the text *EN Button* if the device locale is *EN*.
 
-Ruby:
-
-```ruby
-driver.find_element(:tag_name,'button')
-```
-
-Java:
-
-```java
-driver.findElement(By.tagName("button"));
-```
 
 ## Web locator Examples
 
