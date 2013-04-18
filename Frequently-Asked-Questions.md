@@ -5,6 +5,7 @@
 * [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
+* [Can't access the Android WebDriver server from another machine](#q-Can't access the Android WebDriver server from another machine)
 
 ### Q: Does selendroid require to modify your app?
 
@@ -25,3 +26,14 @@ A: No, selendroid is not starting or creating emulators.
 ### Q: How do you test that actually selendroid works fine?
 
 A: We are maintaining a special test app with a bunch of automated tests. Those tests are executed before we release and also everytime a commit is done. We use as a continuous integration server [Travis-ci](http://www.travis-ci.org).
+
+### Q: Can't access the Android WebDriver server from another machine
+
+If you want to access the Android WebDriver server from another machine (or an interface which isn't localhost), do the following after doing the port forwarding:
+```bash
+# Instal socat, one time setup
+$sudo apt-get install socat
+
+$socat TCP-LISTEN:8081,fork TCP:localhost:8080
+```
+Now the Android WebDriver server can be accessed from http://hostname:8081/wd/hub from any machine or network interface. 
