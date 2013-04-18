@@ -5,7 +5,7 @@
 * [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
-* [Can't access the Android WebDriver server from another machine](#q-Can't access the Android WebDriver server from another machine)
+* [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
 
 ### Q: Does selendroid require to modify your app?
 
