@@ -7,9 +7,27 @@ The recommended way of building a selendroid-server for your app is to use the r
 		sudo gem install selendroid
 		selendroid build-and-start pathToYour.apk
 
+After running this commands the application under test and the selendroid server are installed on the device and the server is started on port 8080.
+
 ## Running Tests
 
 Now you are able to run the test.
+A sample test looks like:
+
+```java
+		driver = new AndroidDriver(new URL("http://localhost:8080/wd/hub"), getDefaultCapabilities());
+		driver.findElement(By.id("startUserRegistration")).click();
+		
+		WebDriverWait wait = new WebDriverWait(driver, 5);
+		WebElement inputUsername =
+         	wait.until(ExpectedConditions.presenceOfElementLocated(By.id("inputUsername")));
+		inputUsername.sendKeys(user.getUsername());
+		Assert.assertEquals(nameInput.getText(), "Mr. Burns");
+		nameInput.clear();
+		nameInput.sendKeys(user.getName());
+		takeScreenShot("User data entered.");
+		driver.findElement(By.id("btnRegisterUser")).click();
+```
 
 ## Manual Installation
 
