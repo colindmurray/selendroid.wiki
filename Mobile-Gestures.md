@@ -7,6 +7,7 @@ Selendroid is implementing (since version 0.3) the [Advanced User Interactions A
 Ruby:
 
 ```ruby
+include Selenium::WebDriver::DriverExtensions::HasTouchScreen
 pages = driver.find_element(:id,'vp_pages')
 driver.touch.flick(pages,-100,0,:normal).perform
 ```
