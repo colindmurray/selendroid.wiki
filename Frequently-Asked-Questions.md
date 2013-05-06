@@ -6,6 +6,7 @@
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
 * [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
+* [How can I chat with the developers]()
 
 ### Q: Does selendroid require to modify your app?
 
@@ -29,7 +30,7 @@ A: We are maintaining a special test app with a bunch of automated tests. Those 
 
 ### Q: Can't access the Android WebDriver server from another machine
 
-If you want to access the Android WebDriver server from another machine (or an interface which isn't localhost), do the following after doing the port forwarding:
+A: If you want to access the Android WebDriver server from another machine (or an interface which isn't localhost), do the following after doing the port forwarding:
 ```bash
 # Instal socat, one time setup
 $sudo apt-get install socat
@@ -37,3 +38,7 @@ $sudo apt-get install socat
 $socat TCP-LISTEN:8081,fork TCP:localhost:8080
 ```
 Now the Android WebDriver server can be accessed from http://hostname:8081/wd/hub from any machine or network interface. 
+
+### Q: How can I chat with the developers?
+
+A: Come and join us on IRC: #selendroid on freenode.net
