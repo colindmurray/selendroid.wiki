@@ -46,6 +46,8 @@ This is the initial subset of the [WebDriver W3C Working Draft (Selenium WebDriv
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
 | POST | session/:sessionId/touch/scroll | Scroll on the touch screen using finger based motion events. | ✔ | ✔ |
 | POST | /session/:sessionId/execute | Inject a snippet of !JavaScript into the page for execution in the context of the currently selected frame. | *Partially SUPPORTED* | ✔ |
+| GET | /session/:sessionId/window_handle | Retrieve the current window handle. | ✔ | ✔ |
+| GET | /session/:sessionId/window_handles | Retrieve the list of all window handles available to the session. | ✔ | ✔ |
 
 
 [1] For more information on finding and interacting with elements, and which locator strategies are supported in Selendroid, visit [Finding](wiki/Finding-Elements) and [interacting with elements](wiki/Element-Interactions).
@@ -59,8 +61,6 @@ This is the initial subset of the [WebDriver W3C Working Draft (Selenium WebDriv
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
 | POST | /session/:sessionId/timeouts | Configure the amount of time that a particular type of operation can execute for before they are aborted and a Timeout error is returned to the client. |
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by `/session/:sessionId/execute_async` are permitted to run before they are aborted and a Timeout error is returned to the client. |
-| GET | /session/:sessionId/window_handle | Retrieve the current window handle. |
-| GET | /session/:sessionId/window_handles | Retrieve the list of all window handles available to the session. |
 | POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. |
 | POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. |
 | POST | /session/:sessionId/refresh | Refresh the current page. |
