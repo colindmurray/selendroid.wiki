@@ -28,7 +28,7 @@ This means selendroid-server app and the app under tests have been signed with d
 
 ## Testing Selendroid itself
 
-To test selendroid there is a [special app](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app) that we use to verify that everything is working as expected. The end-to-end tests for this application are called large tests are are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests).
+To test selendroid there is a [special app](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app) that we use to verify that everything is working as expected. The end-to-end tests for this application are called large tests are are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app/src/test/java/org/openqa/selendroid).
 
 ### The main tests for verifying selendroid are:
 
@@ -36,7 +36,7 @@ To test selendroid there is a [special app](https://github.com/DominikDary/selen
 * ChildElementFindingTest
 * ElementInteractionTests
 
-Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-large-tests/src/main/java/org/openqa/selendroid/webviewdrivertests).
+Selendroid's native focused tests are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app/src/test/java/org/openqa/selendroid/nativetests) where as the hybrid (web view) focused test are located [here](https://github.com/DominikDary/selendroid/tree/master/selendroid-test-app/src/test/java/org/openqa/selendroid/webviewdrivertests).
 
 ### Testing selendroid requires following steps:
 
@@ -45,7 +45,7 @@ Selendroid's native focused tests are located [here](https://github.com/DominikD
 * install the server via `adb install -r selendroid-server/target/selendroid-server-0.3.apk`
 * install the server via `adb install -r selendroid-test-app/target/selendroid-test-app-0.3.apk`
 * `./selendroid-server/start-server.sh`
-* `cd selendroid-large-tests`
+* `cd selendroid-test-app`
 * `mvn clean install -DskipTests=false`
 * drink a coffee and wait for the test results ;-)
 
