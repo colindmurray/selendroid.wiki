@@ -6,7 +6,7 @@
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
 * [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
-* [How can I chat with the developers]()
+* [How can I chat with the developers](#q-how-can-i-chat-with-the-developers)
 
 ### Q: Does selendroid require to modify your app?
 
