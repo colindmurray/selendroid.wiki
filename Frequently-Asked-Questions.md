@@ -8,6 +8,7 @@
 * [Can't access the Android WebDriver server from another machine](Frequently-Asked-Questions#q-cant-access-the-android-webdriver-server-from-another-machine)
 * [How can I chat with the developers?](Frequently-Asked-Questions##q-how-can-i-chat-with-the-developers)
 * [How can I get the HTML source of the webview?](Frequently-Asked-Questions#q-how-can-i-get-the-html-source-of-the-webview)
+* [What is the architecture of Selenium]()
 
 ### Q: Does selendroid require to modify your app?
 
@@ -47,3 +48,7 @@ A: Come and join us on IRC: #selendroid on freenode.net
 ### Q: How can I get the HTML source of the webview?
 
 A: Selendroid's inspector is not able to display the HTML source of the webview. You can use selendroid's build in mechanism to get the page source. Details are described [here](https://github.com/DominikDary/selendroid/wiki/Selendroid-Inspector#note).
+
+### Q: What is the architecture of Selenium?
+
+A: A very good article about all the architecture details of the selenium project can be found [here](http://www.aosabook.org/en/selenium.html).
