@@ -1,6 +1,6 @@
 ## FAQ
 
-* [Does selendroid require to modify your app?](wiki/Frequently-Asked-Questions##q-does-selendroid-require-to-modify-your-app)
+* [Does selendroid require to modify your app?](Frequently-Asked-Questions#q-does-selendroid-require-to-modify-your-app)
 * [Can only the app itself be automated?](#q-can-only-the-app-itself-be-automated)
 * [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
 * [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
