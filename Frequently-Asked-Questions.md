@@ -8,7 +8,7 @@
 * [Can't access the Android WebDriver server from another machine](Frequently-Asked-Questions#q-cant-access-the-android-webdriver-server-from-another-machine)
 * [How can I chat with the developers?](Frequently-Asked-Questions##q-how-can-i-chat-with-the-developers)
 * [How can I get the HTML source of the webview?](Frequently-Asked-Questions#q-how-can-i-get-the-html-source-of-the-webview)
-* [What is the architecture of Selenium]()
+* [What is the architecture of Selenium](Frequently-Asked-Questions#q-what-is-the-architecture-of-selenium)
 
 ### Q: Does selendroid require to modify your app?
 
