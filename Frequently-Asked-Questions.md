@@ -7,7 +7,7 @@
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
 * [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
 * [How can I chat with the developers?](#q-how-can-i-chat-with-the-developers)
-* [How can I get the HTML source of the webview?](q-how-can-i-get-the-html-source-of-the-webview)
+* [How can I get the HTML source of the webview?](##q-how-can-i-get-the-html-source-of-the-webview)
 
 ### Q: Does selendroid require to modify your app?
 
