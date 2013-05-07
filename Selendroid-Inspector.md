@@ -15,6 +15,7 @@ Features
 **Note**: The inspector currently does not support inspecting web views. For getting the html page source you can type in the selendroid shell:
 
 ```ruby
+driver.switch_to.window('WEBVIEW')
 driver.page_source
 ```
 
