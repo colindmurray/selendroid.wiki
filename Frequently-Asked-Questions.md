@@ -1,13 +1,13 @@
 ## FAQ
 
 * [Does selendroid require to modify your app?](Frequently-Asked-Questions#q-does-selendroid-require-to-modify-your-app)
-* [Can only the app itself be automated?](#q-can-only-the-app-itself-be-automated)
-* [Can selendroid automate hybrid apps (web views)?](#q-can-selendroid-automate-hybrid-apps-web-views)
-* [Does selendroid creates and starts automatically emulators for you?](#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
-* [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
-* [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
-* [How can I chat with the developers?](#q-how-can-i-chat-with-the-developers)
-* [How can I get the HTML source of the webview?](##q-how-can-i-get-the-html-source-of-the-webview)
+* [Can only the app itself be automated?](Frequently-Asked-Questions#q-can-only-the-app-itself-be-automated)
+* [Can selendroid automate hybrid apps (web views)?](Frequently-Asked-Questions#q-can-selendroid-automate-hybrid-apps-web-views)
+* [Does selendroid creates and starts automatically emulators for you?](Frequently-Asked-Questions#q-does-selendroid-creates-and-starts-automatically-emulators-for-you)
+* [How do you test that actually selendroid works fine?](Frequently-Asked-Questions#q-how-do-you-test-that-actually-selendroid-works-fine)
+* [Can't access the Android WebDriver server from another machine](Frequently-Asked-Questions#q-cant-access-the-android-webdriver-server-from-another-machine)
+* [How can I chat with the developers?](Frequently-Asked-Questions##q-how-can-i-chat-with-the-developers)
+* [How can I get the HTML source of the webview?](Frequently-Asked-Questions#q-how-can-i-get-the-html-source-of-the-webview)
 
 ### Q: Does selendroid require to modify your app?
 
