@@ -7,6 +7,7 @@
 * [How do you test that actually selendroid works fine?](#q-how-do-you-test-that-actually-selendroid-works-fine)
 * [Can't access the Android WebDriver server from another machine](#q-cant-access-the-android-webdriver-server-from-another-machine)
 * [How can I chat with the developers?](#q-how-can-i-chat-with-the-developers)
+* [How can I get the HTML source of the webview?](#)
 
 ### Q: Does selendroid require to modify your app?
 
@@ -42,3 +43,7 @@ Now the Android WebDriver server can be accessed from http://hostname:8081/wd/hu
 ### Q: How can I chat with the developers?
 
 A: Come and join us on IRC: #selendroid on freenode.net
+
+### Q: How can I get the HTML source of the webview?
+
+A: Selendroid's inspector is not able to display the HTML source of the webview. You can use selendroid's build in mechanism to get the page source. Details are described [here](https://github.com/DominikDary/selendroid/wiki/Selendroid-Inspector#note).
