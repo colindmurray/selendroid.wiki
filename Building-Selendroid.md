@@ -55,3 +55,7 @@ As of now we use [Travis-CI](https://travis-ci.org/DominikDary/selendroid) to bu
 ## Want to chat with the developers?
 
 Come and join us on IRC: #selendroid on freenode.net
+
+## Contributing code
+
+Please fork the project and create pull requests and then we will have there the discussion about merging the contribution into the main project. Please make sure you are using the code formatter (Google Styleguide)[http://code.google.com/p/google-styleguide/].
