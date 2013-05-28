@@ -8,7 +8,7 @@ Selendroid is only able to start and stop Android Virtual Devices (Avd) that alr
 * Install [Intel x86 Emulator Accelerator](http://software.intel.com/en-us/articles/installation-instructions-for-intel-hardware-accelerated-execution-manager-microsoft) on Mac and Windows and use KVM on Linux to enable hardware acceleration to massivly speed up the Emulator
 * Use at least 1024MB of RAM per emulator
 * Use at least 32MB of VM Heap per emulator
-* Use the Host GPU
+* Use the Host GPU. If after the first start of the emulator only a black screen is displayed, please deactivate this option.
 * The number of emulators you can in parallel per machine depends heavily on the hardware of the machine you use.
 
 
