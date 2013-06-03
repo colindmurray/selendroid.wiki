@@ -1,6 +1,8 @@
-**Selendroid Users:**
 **IMPORTANT UPDATE:**
+
 The documentation has moved to [selendroid.io](http://selendroid.io)
+
+
 
 **Selendroid Contributers:**
 *  [Build and Test Selendroid itself](wiki/Building-Selendroid)
