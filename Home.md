@@ -1,7 +1,5 @@
-Welcome to the official **selendroid wiki**!
-
 **Selendroid Users:**
-*  [Checkout the documentation](http://dominikdary.github.io/selendroid/)
+*  *The documentation has moved to [selendroid.io](http://dominikdary.github.io/selendroid/)*
 
 **Selendroid Contributers:**
 *  [Build and Test Selendroid itself](wiki/Building-Selendroid)
