@@ -1,9 +1,13 @@
 **IMPORTANT UPDATE:**
+
+
 The documentation has moved to [selendroid.io](http://selendroid.io)
 
 
 
-###  These are the projects that inspired us, or are depended upon to make selendroid what it is.
+### Credits 
+
+These are the projects that inspired us, or are depended upon to make selendroid what it is.
 
 * [Selenium Project](http://code.google.com/p/selenium/)
 * [NativeDriver Project](http://code.google.com/p/nativedriver/)
