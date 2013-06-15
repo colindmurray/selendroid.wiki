@@ -1,7 +1,7 @@
 **IMPORTANT UPDATE:**
 
 
-The documentation has moved to [selendroid.io](http://selendroid.io)
+The documentation has moved to [http://selendroid.io](http://selendroid.io)
 
 
 
