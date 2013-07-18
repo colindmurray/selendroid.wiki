@@ -16,6 +16,7 @@ h2. Currently Supported
 | POST | /session/:sessionId/execute | Inject a snippet of JavaScript into the page for execution in the context of the currently selected frame. | *NO* |	YES |
 | GET |	/session/:sessionId/screenshot | Take a screenshot of the current page. | YES |	YES |
 | POST | /session/:sessionId/window | Change focus to another window. |	YES | YES |
+| GET | /session/:sessionId/window/:windowHandle/size | Get the size of the specified window. | YES | YES |
 | GET |	/session/:sessionId/source | Get the current page source. | YES	| *NO* |
 | GET | /session/:sessionId/title | Get the current page title. | YES |	YES |
 | POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | YES | YES |
@@ -62,7 +63,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/frame | Change focus to another frame on the page. |
 | DELETE | /session/:sessionId/window |	Close the current window. |
 | POST | /session/:sessionId/window/:windowHandle/size | Change the size of the specified window. |
-| GET | /session/:sessionId/window/:windowHandle/size | Get the size of the specified window. |
 | POST | /session/:sessionId/window/:windowHandle/position | Change the position of the specified window. |
 | GET |	/session/:sessionId/window/:windowHandle/position | Get the position of the specified window. |
 | POST | /session/:sessionId/window/:windowHandle/maximize | Maximize the specified window if not already maximized. |
