@@ -17,7 +17,7 @@ h2. Currently Supported
 | GET |	/session/:sessionId/screenshot | Take a screenshot of the current page. | YES |	YES |
 | POST | /session/:sessionId/window | Change focus to another window. |	YES | YES |
 | GET | /session/:sessionId/window/:windowHandle/size | Get the size of the specified window. | YES | YES |
-| GET |	/session/:sessionId/source | Get the current page source. | YES	| *NO* |
+| GET |	/session/:sessionId/source | Get the current page source. | YES	| YES |
 | GET | /session/:sessionId/title | Get the current page title. | YES |	YES |
 | POST | /session/:sessionId/element | Search for an element on the page, starting from the document root. | YES | YES |
 | POST | /session/:sessionId/elements |	Search for multiple elements on the page, starting from the document root. | YES | YES |
