@@ -1,9 +1,11 @@
 **IMPORTANT UPDATE:**
 
+The user documentation has moved to [http://selendroid.io](http://selendroid.io)
 
-The documentation has moved to [http://selendroid.io](http://selendroid.io)
+Selendroid framework developers:
 
-
+* [AndroidAtoms](https://github.com/selendroid/selendroid/wiki/AndroidAtoms)
+* [JSONWire Protocol](https://github.com/selendroid/selendroid/wiki/JSON-Wire-Protocol:-Supported-Methods)
 
 ### Credits 
 
