@@ -7,4 +7,4 @@ After cloning the selenium project one should run the following command:
 This will generate the file 
 
     build/javascript/android-atoms/AndroidAtoms.java  
-copy the file to the selendroid project to update it.
+copy the file to the selendroid project and update the package to match the destination.
