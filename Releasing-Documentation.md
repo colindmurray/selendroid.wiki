@@ -2,7 +2,7 @@ Project's documentation is located in the repository: https://github.com/selendr
 
 Documentation is based on Twitter's bootstrap library and the [Awestruct](http://awestruct.org/) framework is used for creating static HTML sites.
 
-After you have setup awestruct, you can generate the files locally via which makes them available under [http://localhost:4242](http://localhost:4242):
+After you have setup awestruct, you can generate the files locally via which makes them available under [http://localhost:4242](http://localhost:4242).
 
 ```
 awestruct -s --force
