@@ -6,6 +6,7 @@ Selendroid framework developers:
 
 * [AndroidAtoms](https://github.com/selendroid/selendroid/wiki/AndroidAtoms)
 * [JSONWire Protocol](https://github.com/selendroid/selendroid/wiki/JSON-Wire-Protocol:-Supported-Methods)
+* [Releasing the Documentation](https://github.com/selendroid/selendroid/wiki/Releasing-Documentation)
 
 ### Credits 
 
