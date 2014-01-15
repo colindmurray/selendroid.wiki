@@ -45,11 +45,11 @@ h2. Currently Supported
 | POST | session/:sessionId/touch/flick	| Flick on the touch screen using finger motion events.	| YES |	YES |
 | GET |	/session/:sessionId/element/:id/name | Query for an element's tag name.	| YES |	YES |
 | POST | /session/:sessionId/log | Get the log for a given log type. | YES | YES |
-| GET |	/session/:sessionId/log/types |	Get available log types. | YES | YES | 
-| POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. | NO | YES | 
-| POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. | YES | YES | 
+| GET |	/session/:sessionId/log/types |	Get available log types. | YES | YES |
+| POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. | NO | YES |
+| POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. | YES | YES |
 | POST | /session/:sessionId/refresh | Refresh the current page. | NO | YES |
-| POST | /session/:sessionId/frame | Change focus to another frame on the page. | NO | YES | 
+| POST | /session/:sessionId/frame | Change focus to another frame on the page. | NO | YES |
 
 h2. Not Yet Implemented
 
