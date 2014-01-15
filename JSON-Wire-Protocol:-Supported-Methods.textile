@@ -1,4 +1,6 @@
-This is the initial subset of the "Selenium WebDriver wire protocol":http://code.google.com/p/selenium/wiki/JsonWireProtocol that is currently supported in Selendroid. 
+This is the initial subset of the "Selenium WebDriver wire protocol":http://code.google.com/p/selenium/wiki/JsonWireProtocol that is currently supported in Selendroid.
+
+Always updated is the code: "AndroidServlet (selendroid-server)":https://github.com/selendroid/selendroid/blob/master/selendroid-server/src/main/java/io/selendroid/server/AndroidServlet.java and "SelendroidServlet (selendroid-standalone)":https://github.com/selendroid/selendroid/blob/master/selendroid-standalone/src/main/java/io/selendroid/server/SelendroidServlet.java
 
 h2. Currently Supported
 
@@ -50,6 +52,10 @@ h2. Currently Supported
 | POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. | YES | YES |
 | POST | /session/:sessionId/refresh | Refresh the current page. | NO | YES |
 | POST | /session/:sessionId/frame | Change focus to another frame on the page. | NO | YES |
+| GET | /session/:sessionId/cookie | Retrieve all cookies visible to the current page. | NO | YES |
+| POST | /session/:sessionId/cookie | Set a cookie. | NO | YES |
+| DELETE | /session/:sessionId/cookie |	Delete all cookies visible to the current page. | NO | YES |
+| DELETE | /session/:sessionId/cookie/:name | Delete the cookie with the given name. | NO | YES |
 
 h2. Not Yet Implemented
 
@@ -66,10 +72,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/window/:windowHandle/position | Change the position of the specified window. |
 | GET |	/session/:sessionId/window/:windowHandle/position | Get the position of the specified window. |
 | POST | /session/:sessionId/window/:windowHandle/maximize | Maximize the specified window if not already maximized. |
-| GET | /session/:sessionId/cookie | Retrieve all cookies visible to the current page. |
-| POST | /session/:sessionId/cookie | Set a cookie. |
-| DELETE | /session/:sessionId/cookie |	Delete all cookies visible to the current page. |
-| DELETE | /session/:sessionId/cookie/:name | Delete the cookie with the given name. |
 | POST | /session/:sessionId/element/active | Get the element on the page that currently has focus. |
 | GET |	/session/:sessionId/element/:id	| Describe the identified element. |
 | GET |	/session/:sessionId/element/:id/css/:propertyName | Query the value of an element's computed CSS property. |
