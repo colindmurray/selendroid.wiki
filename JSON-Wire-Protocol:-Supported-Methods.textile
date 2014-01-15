@@ -46,21 +46,21 @@ h2. Currently Supported
 | GET |	/session/:sessionId/element/:id/name | Query for an element's tag name.	| YES |	YES |
 | POST | /session/:sessionId/log | Get the log for a given log type. | YES | YES |
 | GET |	/session/:sessionId/log/types |	Get available log types. | YES | YES | 
+| POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. | NO | YES | 
+| POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. | YES | YES | 
+| POST | /session/:sessionId/refresh | Refresh the current page. | NO | YES |
+| POST | /session/:sessionId/frame | Change focus to another frame on the page. | NO | YES | 
 
 h2. Not Yet Implemented
 
 |_. *HTTP Method* |_. *Path* |_. *Summary* |
 | POST | /session/:sessionId/timeouts/async_script | Set the amount of time, in milliseconds, that asynchronous scripts executed by/session/:sessionId/execute_async are permitted to run before they are aborted and a Timeout error is returned to the client. |
-| POST | /session/:sessionId/forward | Navigate forwards in the browser history, if possible. |
-| POST | /session/:sessionId/back | Navigate backwards in the browser history, if possible. |
-| POST | /session/:sessionId/refresh | Refresh the current page. |
 | POST | /session/:sessionId/execute_async | Inject a snippet of JavaScript into the page for execution in the context of the currently selected frame. |
 | GET |	/session/:sessionId/ime/available_engines | List all available engines on the machine. |
 | GET | /session/:sessionId/ime/active_engine |	Get the name of the active IME engine. |
 | GET |	/session/:sessionId/ime/activated | Indicates whether IME input is active at the moment (not if it's available. |
 | POST | /session/:sessionId/ime/deactivate | De-activates the currently-active IME engine. |
 | POST | /session/:sessionId/ime/activate | Make an engines that is available (appears on the listreturned by getAvailableEngines) active. |
-| POST | /session/:sessionId/frame | Change focus to another frame on the page. |
 | DELETE | /session/:sessionId/window |	Close the current window. |
 | POST | /session/:sessionId/window/:windowHandle/size | Change the size of the specified window. |
 | POST | /session/:sessionId/window/:windowHandle/position | Change the position of the specified window. |
