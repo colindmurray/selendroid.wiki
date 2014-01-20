@@ -56,6 +56,10 @@ h2. Currently Supported
 | POST | /session/:sessionId/cookie | Set a cookie. | NO | YES |
 | DELETE | /session/:sessionId/cookie |	Delete all cookies visible to the current page. | NO | YES |
 | DELETE | /session/:sessionId/cookie/:name | Delete the cookie with the given name. | NO | YES |
+| GET |	/session/:sessionId/alert_text | Gets the text of the currently displayed JavaScript alert(), confirm(), or prompt() dialog. | NO | YES |
+| POST | /session/:sessionId/alert_text	| Sends keystrokes to a JavaScript prompt() dialog. | NO | YES |
+| POST | /session/:sessionId/accept_alert | Accepts the currently displayed alert dialog. | NO | YES |
+| POST | /session/:sessionId/dismiss_alert | Dismisses the currently displayed alert dialog. | NO | YES |
 
 h2. Not Yet Implemented
 
@@ -77,10 +81,6 @@ h2. Not Yet Implemented
 | GET |	/session/:sessionId/element/:id/css/:propertyName | Query the value of an element's computed CSS property. |
 | GET |	/session/:sessionId/orientation | Get the current browser orientation. |
 | POST | /session/:sessionId/orientation | Set the browser orientation. |
-| GET |	/session/:sessionId/alert_text | Gets the text of the currently displayed JavaScript alert(), confirm(), or prompt() dialog. |
-| POST | /session/:sessionId/alert_text	| Sends keystrokes to a JavaScript prompt() dialog. |
-| POST | /session/:sessionId/accept_alert | Accepts the currently displayed alert dialog. |
-| POST | /session/:sessionId/dismiss_alert | Dismisses the currently displayed alert dialog. |
 | POST | /session/:sessionId/moveto | Move the mouse by an offset of the specificed element. |
 | POST | /session/:sessionId/click | Click any mouse button (at the coordinates set by the last moveto command). |
 | POST | /session/:sessionId/buttondown	| Click and hold the left mouse button (at the coordinates set by the last moveto command). |
