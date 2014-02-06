@@ -8,8 +8,11 @@ After you have setup awestruct, you can generate the files locally via which mak
 awestruct -s --force
 ```
 
+*Hint:* The samples on quick start page are loaded via javascript from the demo-project repo. If the files got updated there, the sha of the corresponding file must be update. The sha of a file can be displayed via: `git rev-parse HEAD:src/main/python/FindElementTest.py`
+
 If changes are looking fine, they can be pushed to the github-pages automatically via:
 
 ```
 awestruct -P production --deploy
 ```
+
