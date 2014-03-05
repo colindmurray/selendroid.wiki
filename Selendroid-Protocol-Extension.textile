@@ -1,0 +1,18 @@
+Selendroid is extending W3c's WebDriver spec. This document describes the new end-points.
+
+Always updated is the code: "AndroidServlet (selendroid-server)":https://github.com/selendroid/selendroid/blob/master/selendroid-server/src/main/java/io/selendroid/server/AndroidServlet.java and "SelendroidServlet (selendroid-standalone)":https://github.com/selendroid/selendroid/blob/master/selendroid-standalone/src/main/java/io/selendroid/server/SelendroidServlet.java
+
+h2. Currently Extensions in selendroid-standalone
+
+|_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Support status* |_. *Hybrid Support status* |
+| POST | /wd/hub/-selendroid/:sessionId/adb/sendKeyEvent | Send key event via adb | YES | YES |
+| POST | /wd/hub/-selendroid/:sessionId/adb/sendText | Send text via adb | YES | YES |
+| POST | /wd/hub/-selendroid/:sessionId/adb/tap | Tap on a screen location via adb | YES | YES |
+
+h2. Currently Extensions in selendroid-server
+
+|_. *HTTP Method* |_. *Path* |_. *Summary* |_. *Native Support status* |_. *Hybrid Support status* |
+| GET |	/wd/hub/-selendroid/:sessionId/screen/brightness | Query screen's brightness | YES | YES |
+| POST | /wd/hub/-selendroid/:sessionId/screen/brightness | Set the screen brightness | YES | YES |
+| GET |	/wd/hub/-selendroid/:sessionId/configure/command/:command | Query command configuration | YES | YES |
+| POST | /wd/hub/-selendroid/:sessionId/configure/command/:command | Set the command configuration | YES | YES |
