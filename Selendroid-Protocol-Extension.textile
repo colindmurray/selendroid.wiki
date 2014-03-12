@@ -8,6 +8,8 @@ h2. Currently Extensions in selendroid-standalone
 | POST | /wd/hub/-selendroid/:sessionId/adb/sendKeyEvent | Send key event via adb | YES | YES |
 | POST | /wd/hub/-selendroid/:sessionId/adb/sendText | Send text via adb | YES | YES |
 | POST | /wd/hub/-selendroid/:sessionId/adb/tap | Tap on a screen location via adb | YES | YES |
+| POST | /wd/hub/-selendroid/:sessionId/adb/executeShellCommand | Execute shell script o the device via adb | YES | YES |
+
 
 h2. Currently Extensions in selendroid-server
 
