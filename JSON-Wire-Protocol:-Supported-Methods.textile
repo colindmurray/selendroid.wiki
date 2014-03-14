@@ -36,6 +36,7 @@ h2. Currently Supported
 | GET | /session/:sessionId/element/:id/attribute/:name	| Get the value of an element's attribute. | YES | YES |
 | GET |	/session/:sessionId/element/:id/displayed | Determine if an element is currently displayed. | YES | YES |
 | GET |	/session/:sessionId/element/:id/location | Determine an element's location on the page. | YES |	YES |
+| GET | /session/:sessionId/element/:id/location_in_view | Determine an element's location on the screen once it has been scrolled into view. | YES | YES |
 | GET |	/session/:sessionId/element/:id/size | Determine an element's size in pixels. |	YES | YES |
 | POST | /session/:sessionId/touch/click | Single tap on the touch enabled device. | YES | YES |
 | POST | /session/:sessionId/touch/down | Finger down on the screen. | YES | YES |
@@ -87,7 +88,6 @@ h2. Not Yet Implemented
 | POST | /session/:sessionId/buttonup |	Releases the mouse button previously held (where the mouse is currently at). |
 | POST | /session/:sessionId/doubleclick | Double-clicks at the current mouse coordinates (set by moveto). |
 | GET |	/session/:sessionId/element/:id/equals/:other |	Test if two element IDs refer to the same DOM element. |
-| GET | /session/:sessionId/element/:id/location_in_view | Determine an element's location on the screen once it has been scrolled into view. |
 | GET |	/session/:sessionId/location | Get the current geo location. |
 | POST | /session/:sessionId/location |	Set the current geo location. |
 | GET |	/session/:sessionId/local_storage | Get all keys of the storage. |
