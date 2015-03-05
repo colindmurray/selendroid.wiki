@@ -21,7 +21,9 @@ The following section describes the process of attaching a debugger to a Selendr
 
 1. With the selendroid project open in Intelij, place a breakpoint in the Selendroid-server code of interest.
 
-1. Run Selendroid-standalone.  Within your selendroid test code place a break point before the command you wish to debug is executed.  You must break after creation of the SelendroidDriver instance in order for the process to show up in your Android Device.
+1. Run Selendroid-standalone.  
+
+1. Within your selendroid test code place a break point before the command you wish to debug is executed.  You must break after creation of the SelendroidDriver instance in order for the process to show up in your Android Device.
 
 1. Run your selendroid test in debugging mode, waiting for it to halt at the breakpoint.  An Android Virtual Device should pop up if not already open with the app under test opening shortly after.
 
