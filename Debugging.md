@@ -3,21 +3,32 @@
 ### Debugging Selendroid-standalone Server
 
 In order to set Selendroid-standalone up to be both runnable and debuggable within Intelij simply follow the steps below:
+
 1. Go to Run > Edit Configurations...
+
 1. Using the green +, add a new Jar Application configuration.
+
 1. For "Path to JAR" browse to the /selendroid-standalone/target/ directory and select the jar titled selendroid-standalone-*-SNAPSHOT-with-dependencies.jar
+
 1. Add any command line arguments under "Program arguments". (e.g. "-app selendroid-test-app/target/selendroid-test-app-*-SNAPSHOT.apk" to run the test app)
+
 1. Run or debug selendroid-standalone using the new run configuration.
 
 
 ### Debugging Selendroid-Server
 
 The following section describes the process of attaching a debugger to a Selendroid-server process running on an Android Virtual Device.  Commands are issued to Selendroid-server using a SelendroidDriver object can be debugged using this guide.  Here's a few steps to follow to get started, followed by an example.
+
 1. With the selendroid project open in Intelij, place a breakpoint in the Selendroid-server code of interest.
+
 1. Run Selendroid-standalone.  Within your selendroid test code place a break point before the command you wish to debug is executed.  You must break after creation of the SelendroidDriver instance in order for the process to show up in your Android Device.
+
 1. Run your selendroid test in debugging mode, waiting for it to halt at the breakpoint.  An Android Virtual Device should pop up if not already open with the app under test opening shortly after.
-1. In the selendroid Intelij project, go to Run > Attach Debugger to Android Process
+
+1. In the selendroid Intelij project, go to Run > Attach Debugger to Android Process.
+
 1. In the window that pops up, find the open emulator and click the arrow to expand the running processes.  One of them should be the app under test.  Select it and press okay.
+
 1. Let the debugger in your selendroid test continue until you hit the breakpoint set in Selendroid-server.
 
 #### Debugging click element example
