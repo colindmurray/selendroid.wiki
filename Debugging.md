@@ -60,7 +60,7 @@ driver.findElement(By.id("showToastButton"))
 ```
 Now, within the selendroid project opened inside Intelij, we'll place a break point within the ClickElement handler code inside SelendroidServer:
 
-![Break Point](../images/clickElementHandlerBreakpoint.png "Break point in ClickElement Handler")
+![Break Point](images/clickElementHandlerBreakpoint.png "Break point in ClickElement Handler")
 
 Make sure selendroid-standalone server is running.  Navigate back to your selendroid test code and run it in debugging mode.  It should open the emulator and the test app within it, but stop before the click command is sent.
 
