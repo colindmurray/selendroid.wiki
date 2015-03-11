@@ -1,5 +1,3 @@
-## Debugging 
-
 ### Debugging Selendroid-standalone Server
 
 In order to set Selendroid-standalone up to be both runnable and debuggable within Intelij simply follow the steps below:
